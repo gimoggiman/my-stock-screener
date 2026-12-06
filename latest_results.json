@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-06T09:56:36.827644+00:00",
-  "tickers_scanned": 65,
+  "last_updated_utc": "2026-12-06T18:33:14.594592+00:00",
+  "tickers_scanned": 66,
   "results": [
     {
       "ticker": "BYND",
@@ -442,7 +442,7 @@
       "insider_pct": 0.3,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3649,
-      "recent_news": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America | 3 EV Stocks With Revenue Growth Up To 33% | Tesla Has “1.7 Million Customers” Paying for FSD as China Gives a Partial Nod. Jim Chanos Isn’t Impressed"
+      "recent_news": "Germany’s Auto Industry Is Running Out of Road | Quote Of The Day By Henry Ford: 'A Business That Makes Nothing But Money Is A...' | Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America"
     },
     {
       "ticker": "GT",
@@ -530,6 +530,23 @@
       "recent_news": "Meta upgraded, Zillow downgraded: Wall Street's top analyst calls | Sector Update: Healthcare Stocks Edge Higher Late Afternoon | Are Investors Undervaluing GoodRx (GDRX) Right Now?"
     },
     {
+      "ticker": "NLST",
+      "score": 39.1,
+      "last_close": 5.65,
+      "rel_volume": 1.2,
+      "price_change_pct": 5.41,
+      "gap_pct": 4.38,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 2192435200,
+      "float_shares": 378061159,
+      "cash_debt_ratio": 278.67,
+      "insider_pct": 2.8,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Netlist Secures Nasdaq Listing: What Does it Mean for Investors? | Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus | NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’"
+    },
+    {
       "ticker": "SWBI",
       "score": 38.6,
       "last_close": 16.49,
@@ -561,7 +578,7 @@
       "insider_pct": 3.2,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Is Cipher Digital Stock A Buy Today? | AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue? | IREN Sinks 9% as OpenAI Falls Behind Its Revenue Targets"
+      "recent_news": "Riot’s Cost to Mine a Bitcoin Was $49,912. Bitcoin Just Fell Into the $40Ks | Is Cipher Digital Stock A Buy Today? | AppLovin (APP) Up 12.6% Since Last Earnings Report: Can It Continue?"
     },
     {
       "ticker": "IQ",
@@ -748,7 +765,7 @@
       "insider_pct": 1.4,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 6,
-      "recent_news": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? | XRP Is Trading Far Below Its 200-Day Average: Could History Offer Clues to a Recovery? | Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes?"
+      "recent_news": "Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? | 'I Can't Do This Much Longer': A Burned-Out Worker Asked How to Retire ASAP. Early Retirees Answered | SoFi Just Forecast $0.90 in Earnings Per Share in 2027. Here's What That Says About the Stock's Valuation."
     },
     {
       "ticker": "PEPG",
