@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-06T01:30:53.243043+00:00",
-  "tickers_scanned": 64,
+  "last_updated_utc": "2026-12-06T09:56:36.827644+00:00",
+  "tickers_scanned": 65,
   "results": [
     {
       "ticker": "BYND",
@@ -29,7 +29,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 279518496,
-      "float_shares": 28834120,
+      "float_shares": 28921544,
       "cash_debt_ratio": 0.45,
       "insider_pct": 3.1,
       "dilution_risk": "낮음",
@@ -71,6 +71,23 @@
       "recent_news": "Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarter Revenue Guidance Misses Expectations | Why UiPath Sank Today | UiPath: 3 Key Takeaways for Long-Term Investors"
     },
     {
+      "ticker": "SPWH",
+      "score": 75.0,
+      "last_close": 1.65,
+      "rel_volume": 4.17,
+      "price_change_pct": 17.02,
+      "gap_pct": 15.96,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 64583416,
+      "float_shares": 34222166,
+      "cash_debt_ratio": 0.0,
+      "insider_pct": 6.1,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Ulta Beauty (ULTA) Q3 Earnings and Revenues Surpass Estimates | 1 oversold stock primed to rebound and 2 facing challenges | 3 Stocks Under $10 Walking a Fine Line"
+    },
+    {
       "ticker": "BV",
       "score": 73.4,
       "last_close": 10.26,
@@ -86,6 +103,23 @@
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 42,
       "recent_news": "New Strong Sell Stocks for November 25th | BrightView (BV) Q4 2026 Earnings Call Transcript | BrightView Q4 Earnings Call Highlights"
+    },
+    {
+      "ticker": "IEP",
+      "score": 72.0,
+      "last_close": 2.33,
+      "rel_volume": 2.74,
+      "price_change_pct": -18.53,
+      "gap_pct": -19.18,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1763719680,
+      "float_shares": 98034055,
+      "cash_debt_ratio": 0.34,
+      "insider_pct": 0.0,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
+      "recent_news": "Icahn Enterprises (IEP) Takes a Massive Hit as Traders Rethink Bets | Carl Icahn Loses Billionaire Status as Debt Woes Deepen | Carl Icahn's firm hits record low after report bondholders hire advisers amid debt selloff"
     },
     {
       "ticker": "BBW",
@@ -114,7 +148,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 1608674176,
-      "float_shares": 94935175,
+      "float_shares": 94877444,
       "cash_debt_ratio": 46.69,
       "insider_pct": 13.8,
       "dilution_risk": "낮음",
@@ -233,7 +267,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 692188096,
-      "float_shares": 49638259,
+      "float_shares": 49645756,
       "cash_debt_ratio": 1.53,
       "insider_pct": 6.3,
       "dilution_risk": "낮음",
@@ -250,7 +284,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 1212963584,
-      "float_shares": 75790985,
+      "float_shares": 75794884,
       "cash_debt_ratio": 1.14,
       "insider_pct": 9.1,
       "dilution_risk": "높음",
@@ -360,23 +394,6 @@
       "recent_news": "United States Antimony Rises 5% as Critical Minerals Extend Week’s Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6% | MP Materials and USA Rare Earth Climb 6% as Thailand’s Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12% | USA Rare Earth Drops 6% as China Extends Mineral Export Pause and New U.S. Tariffs Loom; Critical Metals Declines 5%, MP Materials Falls 3%"
     },
     {
-      "ticker": "RC",
-      "score": 50.3,
-      "last_close": 0.53,
-      "rel_volume": 0.88,
-      "price_change_pct": -8.62,
-      "gap_pct": -8.28,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 85196744,
-      "float_shares": 140442117,
-      "cash_debt_ratio": 0.04,
-      "insider_pct": 11.0,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 16,
-      "recent_news": "Ready Capital (RC) Stock Sees Fair Value Moves Lower As Analysts Cut Targets | Ready Capital: 3 Key Takeaways for Long-Term Investors | What Ready Capital (RC) Said on Its Q3 Earnings Call"
-    },
-    {
       "ticker": "NUVB",
       "score": 48.4,
       "last_close": 5.55,
@@ -392,6 +409,23 @@
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
       "recent_news": "Why Nuvation Bio Stock Is In Focus After Ibtrozi Approval And Conference Updates | Nuvation Bio (NUVB) Is Making Headlines. Should You Be Watching? | Nuvation Bio And 2 Penny Stocks To Watch"
+    },
+    {
+      "ticker": "OPTU",
+      "score": 47.9,
+      "last_close": 0.727,
+      "rel_volume": 0.68,
+      "price_change_pct": -8.78,
+      "gap_pct": -9.86,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 277224448,
+      "float_shares": 144410883,
+      "cash_debt_ratio": 0.04,
+      "insider_pct": 20.0,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Did Optimum Communications' 70% Drop Catch You Out? What Bears Saw | Optimum nears creditor deal to slash $26B debt load by more than half - Bloomberg | Optimum Skips Bond Interest Payments Amid Restructuring Talks"
     },
     {
       "ticker": "F",
@@ -429,11 +463,11 @@
     },
     {
       "ticker": "FLNC",
-      "score": 43.4,
+      "score": 43.6,
       "last_close": 5.19,
       "rel_volume": 0.67,
       "price_change_pct": -6.65,
-      "gap_pct": -7.91,
+      "gap_pct": -8.0,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 1010985536,
@@ -442,7 +476,7 @@
       "insider_pct": 14.4,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Tesla’s Megafactory Texas Builds “200 Megapack 3s/Week.” Here’s Why That Matters for Tesla’s Margins | January-effect small-cap tax-loss rebound candidates for 2027 | FLNC Delivery Delays Deepen Q4 Loss as Record Orders Raise the Stakes"
+      "recent_news": "3 Data Center Power Stocks For Investors Looking Beyond The US | Tesla’s Megafactory Texas Builds “200 Megapack 3s/Week.” Here’s Why That Matters for Tesla’s Margins | January-effect small-cap tax-loss rebound candidates for 2027"
     },
     {
       "ticker": "VNET",
@@ -496,29 +530,29 @@
       "recent_news": "Meta upgraded, Zillow downgraded: Wall Street's top analyst calls | Sector Update: Healthcare Stocks Edge Higher Late Afternoon | Are Investors Undervaluing GoodRx (GDRX) Right Now?"
     },
     {
-      "ticker": "NLST",
-      "score": 39.1,
-      "last_close": 5.65,
-      "rel_volume": 1.2,
-      "price_change_pct": 5.41,
-      "gap_pct": 4.38,
+      "ticker": "SWBI",
+      "score": 38.6,
+      "last_close": 16.49,
+      "rel_volume": 4.49,
+      "price_change_pct": 0.37,
+      "gap_pct": -1.28,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 2192435200,
-      "float_shares": 378061159,
-      "cash_debt_ratio": 278.67,
-      "insider_pct": 2.8,
+      "market_cap": 890275840,
+      "float_shares": 43922613,
+      "cash_debt_ratio": 0.2,
+      "insider_pct": 18.7,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Netlist Secures Nasdaq Listing: What Does it Mean for Investors? | Stock Futures Tick Higher After November’s Choppy AI Trade — NVDA, MRVL, RBRK, NLST In Focus | NLST Stock Rises Overnight: Netlist’s Nasdaq Return Sparks Bullish Turn Among Retail Traders — ‘They Made The Nearly Impossible, Possible’"
+      "recent_news": "Smith & Wesson: 3 Key Takeaways for Long-Term Investors | Smith & Wesson Breakout Misfires After Beat-And-Raise Quarter | Smith & Wesson (SWBI) Q2 2027 Earnings Call Transcript"
     },
     {
       "ticker": "CIFR",
-      "score": 37.4,
+      "score": 38.1,
       "last_close": 7.0,
       "rel_volume": 1.01,
       "price_change_pct": -5.28,
-      "gap_pct": -4.87,
+      "gap_pct": -5.21,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 3194555904,
@@ -615,6 +649,23 @@
       "recent_news": "Stock Market Today, Dec. 2: Opendoor Falls Ahead of Fed Meeting | Why Opendoor Technologies Stock Swooned on Monday | 3 Penny Stocks To Watch In November 2026"
     },
     {
+      "ticker": "ABSI",
+      "score": 35.3,
+      "last_close": 11.16,
+      "rel_volume": 0.91,
+      "price_change_pct": 5.18,
+      "gap_pct": 4.52,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1927843200,
+      "float_shares": 164742497,
+      "cash_debt_ratio": 52.84,
+      "insider_pct": 11.7,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Is Absci (ABSI) Priced Too Richly Against Its Book Value? | Absci Stock In Focus After Earnings Report And Commercial Chief Hire | ARKK Is Down, But These 10 Cathie Wood Stocks Have Soared Up to 285% in 2026"
+    },
+    {
       "ticker": "CAPR",
       "score": 35.3,
       "last_close": 2.07,
@@ -632,23 +683,6 @@
       "recent_news": "CAPR Stock Hits Lowest Level In Over 6.5 Years — Oppenheimer Says Path To Deramiocel Approval Will Take ‘Several Years’ | Capricor Therapeutics Shares Slip After Oppenheimer Downgrades Stock Following FDA Rejection of Deramiocel | Nelson Peltz-Backed Janus Henderson Loads Up On ImmunityBio: IBRX Stake Worth More Than SLS, CAPR And IOVA Combined"
     },
     {
-      "ticker": "ABSI",
-      "score": 35.1,
-      "last_close": 11.16,
-      "rel_volume": 0.91,
-      "price_change_pct": 5.18,
-      "gap_pct": 4.43,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 1927843200,
-      "float_shares": 164742497,
-      "cash_debt_ratio": 52.84,
-      "insider_pct": 11.7,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "Is Absci (ABSI) Priced Too Richly Against Its Book Value? | Absci Stock In Focus After Earnings Report And Commercial Chief Hire | ARKK Is Down, But These 10 Cathie Wood Stocks Have Soared Up to 285% in 2026"
-    },
-    {
       "ticker": "GENI",
       "score": 34.9,
       "last_close": 5.72,
@@ -663,7 +697,7 @@
       "insider_pct": 9.1,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Genius Sports: 3 Key Takeaways for Long-Term Investors | Genius Sports (GENI) Stock Is Up 11.3% Today Without Company News | Genius Sports (GENI) Stock Looks Fully Priced Against Its Sales"
+      "recent_news": "Genius Sports (GENI) Stock Looks Overvalued At Current Sales Levels | Genius Sports: 3 Key Takeaways for Long-Term Investors | Genius Sports (GENI) Stock Is Up 11.3% Today Without Company News"
     },
     {
       "ticker": "LFST",
@@ -745,11 +779,11 @@
     },
     {
       "ticker": "CDE",
-      "score": 25.1,
+      "score": 25.0,
       "last_close": 13.38,
       "rel_volume": 1.33,
       "price_change_pct": 1.98,
-      "gap_pct": 1.79,
+      "gap_pct": 1.75,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -765,11 +799,11 @@
     },
     {
       "ticker": "VISN",
-      "score": 23.3,
+      "score": 23.1,
       "last_close": 4.21,
       "rel_volume": 0.56,
       "price_change_pct": -3.22,
-      "gap_pct": -3.56,
+      "gap_pct": -3.45,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -790,16 +824,6 @@
       "rel_volume": 0.6,
       "price_change_pct": -2.98,
       "gap_pct": -2.85,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "BCRX",
-      "score": 20.4,
-      "last_close": 7.54,
-      "rel_volume": 0.45,
-      "price_change_pct": -3.08,
-      "gap_pct": -2.96,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -840,16 +864,6 @@
       "rel_volume": 1.12,
       "price_change_pct": -1.02,
       "gap_pct": -1.12,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "GO",
-      "score": 18.0,
-      "last_close": 10.95,
-      "rel_volume": 0.78,
-      "price_change_pct": 1.86,
-      "gap_pct": 1.67,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -904,16 +918,6 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "HNST",
-      "score": 11.4,
-      "last_close": 4.65,
-      "rel_volume": 0.85,
-      "price_change_pct": -0.21,
-      "gap_pct": -0.43,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "INTR",
       "score": 11.2,
       "last_close": 4.19,
@@ -924,12 +928,32 @@
       "short_volume_ratio_pct": null
     },
     {
+      "ticker": "UPST",
+      "score": 10.9,
+      "last_close": 17.015,
+      "rel_volume": 0.63,
+      "price_change_pct": 0.92,
+      "gap_pct": 0.36,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
       "ticker": "FMC",
       "score": 9.6,
       "last_close": 4.1,
       "rel_volume": 0.54,
       "price_change_pct": 0.99,
       "gap_pct": -0.12,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "OI",
+      "score": 8.9,
+      "last_close": 4.81,
+      "rel_volume": 0.71,
+      "price_change_pct": 0.0,
+      "gap_pct": 0.31,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     }
