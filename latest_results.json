@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-07T23:37:44.632969+00:00",
+  "last_updated_utc": "2026-12-08T09:54:42.030309+00:00",
   "tickers_scanned": 63,
   "results": [
     {
@@ -17,7 +17,7 @@
       "insider_pct": null,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View | Brighthouse Financial (BHF) Stock Fair Value Moves Lower On Aquarian Deal Risk | Why Brighthouse Financial Plunged Today"
+      "recent_news": "Brighthouse Financial (BHF) Falls to 5-Year Low After This Painful Surprise | Brighthouse Financial (BHF) Stock Looks Discounted After A 45% Slide | Brighthouse Financial (BHF) Deal Collapse Raises The Question As Fair Value Stays In View"
     },
     {
       "ticker": "LAES",
@@ -37,6 +37,23 @@
       "recent_news": "BC-Most Active Stocks | Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound | SEALSQ to Supply QS7001 Post-Quantum Evaluation Kits as US Technology Industry Calls for Faster Cryptographic Migration"
     },
     {
+      "ticker": "GEMI",
+      "score": 72.6,
+      "last_close": 1.54,
+      "rel_volume": 2.79,
+      "price_change_pct": 10.0,
+      "gap_pct": 11.43,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 201779488,
+      "float_shares": 47031658,
+      "cash_debt_ratio": 0.32,
+      "insider_pct": 3.9,
+      "dilution_risk": "주의",
+      "recent_dilution_filings_90d": 1,
+      "recent_news": "Gemini Space Station (GEMI) Stock Fair Value Moves Lower As Analysts Cut Estimates | Before the bell: Crypto has a new night owl friend | Morgan Stanley sends sharp warning on Circle, Coinbase"
+    },
+    {
       "ticker": "MAT",
       "score": 72.5,
       "last_close": 14.78,
@@ -50,25 +67,8 @@
       "cash_debt_ratio": 0.2,
       "insider_pct": 1.1,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 17,
+      "recent_dilution_filings_90d": 16,
       "recent_news": "MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid | Sector Update: Consumer Stocks Decline Late Afternoon | Mattel shares jump on report of Authentic Brands, Zuru takeover talks"
-    },
-    {
-      "ticker": "GEMI",
-      "score": 72.4,
-      "last_close": 1.54,
-      "rel_volume": 2.78,
-      "price_change_pct": 10.0,
-      "gap_pct": 11.43,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 201779488,
-      "float_shares": 47031658,
-      "cash_debt_ratio": 0.32,
-      "insider_pct": 3.9,
-      "dilution_risk": "주의",
-      "recent_dilution_filings_90d": 1,
-      "recent_news": "Before the bell: Crypto has a new night owl friend | Morgan Stanley sends sharp warning on Circle, Coinbase | Billionaire who sued Zuckerberg considers Amazon over Cloudflare"
     },
     {
       "ticker": "ANVS",
@@ -89,9 +89,9 @@
     },
     {
       "ticker": "GPRO",
-      "score": 63.7,
+      "score": 63.8,
       "last_close": 0.5,
-      "rel_volume": 2.03,
+      "rel_volume": 2.04,
       "price_change_pct": -10.71,
       "gap_pct": -12.89,
       "st_msg_count": null,
@@ -101,7 +101,7 @@
       "cash_debt_ratio": 0.42,
       "insider_pct": 9.8,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 6,
+      "recent_dilution_filings_90d": 4,
       "recent_news": "GoPro: Q3 Earnings Snapshot | GoPro: A Brand That Ran Out of Runway | S&P 500, Nasdaq Futures Rise Premarket — CRWV, GPRO, SPCX, NVDA, NLST Stocks In Focus"
     },
     {
@@ -122,6 +122,23 @@
       "recent_news": "January-effect small-cap tax-loss rebound candidates for 2027 | Why Is QuidelOrtho (QDEL) Down 37.8% Since Last Earnings Report? | What QuidelOrtho Investors Missed Before A 71% Fall"
     },
     {
+      "ticker": "PD",
+      "score": 60.1,
+      "last_close": 16.88,
+      "rel_volume": 1.78,
+      "price_change_pct": 8.62,
+      "gap_pct": 7.66,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1317556352,
+      "float_shares": 75794884,
+      "cash_debt_ratio": 1.14,
+      "insider_pct": 9.1,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 142,
+      "recent_news": "PagerDuty (PD) Shares Jumped, What Is Driving Attention Today? | PagerDuty: 3 Key Takeaways for Long-Term Investors | PagerDuty (PD) Q3 2027 Earnings Call Transcript"
+    },
+    {
       "ticker": "OEC",
       "score": 60.0,
       "last_close": 2.72,
@@ -137,23 +154,6 @@
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
       "recent_news": "Orion Q3 Earnings Call Highlights | Orion SA (OEC) Q3 2026 Earnings Call Highlights: Strong Cash Flow and Deleveraging Amid Demand ... | Orion S.A. (OEC) Q3 2026 Earnings Call Transcript"
-    },
-    {
-      "ticker": "PD",
-      "score": 59.5,
-      "last_close": 16.88,
-      "rel_volume": 1.73,
-      "price_change_pct": 8.62,
-      "gap_pct": 7.66,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 1317556352,
-      "float_shares": 75794884,
-      "cash_debt_ratio": 1.14,
-      "insider_pct": 9.1,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 139,
-      "recent_news": "PagerDuty (PD) Shares Jumped, What Is Driving Attention Today? | PagerDuty: 3 Key Takeaways for Long-Term Investors | PagerDuty (PD) Q3 2027 Earnings Call Transcript"
     },
     {
       "ticker": "XTND",
@@ -175,9 +175,9 @@
     {
       "ticker": "CSIQ",
       "score": 59.1,
-      "last_close": 3.505,
+      "last_close": 3.51,
       "rel_volume": 1.64,
-      "price_change_pct": -11.04,
+      "price_change_pct": -10.91,
       "gap_pct": -11.17,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -221,7 +221,7 @@
       "insider_pct": 4.3,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "January-effect small-cap tax-loss rebound candidates for 2027 | FUBO Stock Rises Overnight: CEO Says ‘FuboTV Strategy Is Sound,’ Lists Three Themes For Growth | FuboTV: 3 Key Takeaways for Long-Term Investors"
+      "recent_news": "fuboTV Targets $300 Million EBITDA as Disney Partnership Opens Growth Opportunities | January-effect small-cap tax-loss rebound candidates for 2027 | FUBO Stock Rises Overnight: CEO Says ‘FuboTV Strategy Is Sound,’ Lists Three Themes For Growth"
     },
     {
       "ticker": "FMC",
@@ -238,7 +238,7 @@
       "insider_pct": 20.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 12,
-      "recent_news": "KeyBanc Gives FMC (FMC) One More Year. Then What? | Should You Buy Nutrien Stock For Its Cash? | Yeti downgraded, Humana upgraded: Wall Street's top analyst calls"
+      "recent_news": "FMC: 3 Key Takeaways for Long-Term Investors | KeyBanc Gives FMC (FMC) One More Year. Then What? | Should You Buy Nutrien Stock For Its Cash?"
     },
     {
       "ticker": "JMIA",
@@ -292,10 +292,27 @@
       "recent_news": "Why United States Antimony Stock Is Falling Today | United States Antimony Rises 5% as Critical Minerals Extend Week’s Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6% | MP Materials and USA Rare Earth Climb 6% as Thailand’s Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12%"
     },
     {
+      "ticker": "BZUN",
+      "score": 48.3,
+      "last_close": 3.15,
+      "rel_volume": 1.29,
+      "price_change_pct": 6.78,
+      "gap_pct": 6.44,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 182361952,
+      "float_shares": 41346204,
+      "cash_debt_ratio": 1.49,
+      "insider_pct": 0.1,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Rise in Tuesday Trading | Asian Equities Traded in the US as American Depositary Receipts Tumble in Wednesday Trading | Baozun (BZUN) Q3 2026 Earnings Call Transcript"
+    },
+    {
       "ticker": "IREN",
-      "score": 48.2,
+      "score": 48.3,
       "last_close": 13.27,
-      "rel_volume": 0.7,
+      "rel_volume": 0.71,
       "price_change_pct": -8.36,
       "gap_pct": -8.63,
       "st_msg_count": null,
@@ -305,8 +322,8 @@
       "cash_debt_ratio": 0.34,
       "insider_pct": 6.5,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 6,
-      "recent_news": "Wall Street is sorting the AI trade by who can pay for it | Wall Street is getting pickier about the AI build-out. Here's how. | CoreWeave, Nebius, and Iren stocks sink as analyst cuts neocloud spending forecast"
+      "recent_dilution_filings_90d": 5,
+      "recent_news": "Wall Street is sorting the AI trade by who can pay for it | Wall Street is getting pickier about the AI build-out. Here's how. | Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut"
     },
     {
       "ticker": "JBLU",
@@ -330,7 +347,7 @@
       "score": 46.6,
       "last_close": 0.601,
       "rel_volume": 1.02,
-      "price_change_pct": 7.34,
+      "price_change_pct": 7.32,
       "gap_pct": 6.29,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -362,9 +379,9 @@
     {
       "ticker": "XRX",
       "score": 45.7,
-      "last_close": 0.753,
+      "last_close": 0.75,
       "rel_volume": 0.49,
-      "price_change_pct": 12.39,
+      "price_change_pct": 11.94,
       "gap_pct": 11.15,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -378,10 +395,10 @@
     },
     {
       "ticker": "CRBU",
-      "score": 45.4,
+      "score": 45.1,
       "last_close": 0.343,
       "rel_volume": 1.41,
-      "price_change_pct": 6.28,
+      "price_change_pct": 6.19,
       "gap_pct": 4.95,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -392,23 +409,6 @@
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
       "recent_news": "Caribou Biosciences (CRBU) Forms 'Hammer Chart Pattern': Time for Bottom Fishing? | Caribou Biosciences (CRBU) Stock Sees Fair Value Cut After Clinical Programs Halted | Caribou Biosciences, Inc. (CRBU) Reports Q3 Loss, Beats Revenue Estimates"
-    },
-    {
-      "ticker": "EVMN",
-      "score": 44.1,
-      "last_close": 9.08,
-      "rel_volume": 0.8,
-      "price_change_pct": 7.08,
-      "gap_pct": 6.72,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 375456736,
-      "float_shares": 24415852,
-      "cash_debt_ratio": 20.59,
-      "insider_pct": 2.8,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 17,
-      "recent_news": "Pelthos Therapeutics Inc. (PTHS) Reports Q3 Loss, Lags Revenue Estimates | Evommune Licenses Experimental Arthritis Drug, Raises $30 Million to Fund Development | Evommune signs $1.1bn licence deal with Hinova for EVO570"
     },
     {
       "ticker": "BHVN",
@@ -423,8 +423,8 @@
       "float_shares": 116588678,
       "cash_debt_ratio": 0.54,
       "insider_pct": 11.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
       "recent_news": "Biohaven’s GLP-1 Combination Study Looks Beyond Pounds Lost | Why Is Ultragenyx (RARE) Up 7.1% Since Last Earnings Report? | Biohaven Receives $350 Million Following Completion of SK Biopharmaceuticals Licensing Agreement"
     },
     {
@@ -479,6 +479,23 @@
       "recent_news": "Upwork (UPWK) Could Be 28% Below Fair Value As Leadership Changes Reset The Story | Leadership Shake Up Might Change The Case For Investing In Upwork Stock (UPWK) | Upwork (UPWK) Stock Could Be 46% Undervalued On Cash Flow"
     },
     {
+      "ticker": "OFIX",
+      "score": 40.6,
+      "last_close": 6.49,
+      "rel_volume": 1.34,
+      "price_change_pct": 5.36,
+      "gap_pct": 4.38,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 264531088,
+      "float_shares": 40434130,
+      "cash_debt_ratio": 0.33,
+      "insider_pct": 2.2,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Six Flags and 4 More Stocks See Action From Activist Investors | Orthofix (OFIX) Upgraded to Buy: What Does It Mean for the Stock? | Can Globus Medical Stock Rally 30% After This Dip?"
+    },
+    {
       "ticker": "XRAY",
       "score": 40.3,
       "last_close": 8.53,
@@ -494,23 +511,6 @@
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
       "recent_news": "DENTSPLY SIRONA (XRAY) Stock May Be Below Fair Value On Sales | Smith + Nephew names new CFO | DENTSPLY SIRONA (XRAY) Stock Fair Value Moves Lower After Q3 Miss And Guidance Cut"
-    },
-    {
-      "ticker": "OFIX",
-      "score": 39.9,
-      "last_close": 6.49,
-      "rel_volume": 1.28,
-      "price_change_pct": 5.36,
-      "gap_pct": 4.38,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 264531088,
-      "float_shares": 40434130,
-      "cash_debt_ratio": 0.33,
-      "insider_pct": 2.2,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "Six Flags and 4 More Stocks See Action From Activist Investors | Orthofix (OFIX) Upgraded to Buy: What Does It Mean for the Stock? | Can Globus Medical Stock Rally 30% After This Dip?"
     },
     {
       "ticker": "LZ",
@@ -560,7 +560,7 @@
       "cash_debt_ratio": 0.31,
       "insider_pct": 5.8,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 34,
+      "recent_dilution_filings_90d": 33,
       "recent_news": "Why Nordic American Tankers (NAT) Is Back In The Spotlight | Is Kuehne & Nagel International (KHNGY) Stock Outpacing Its Transportation Peers This Year? | Nordic American Tankers (NAT) Stock Looks Stretched Following Its Dividend Increase"
     },
     {
@@ -582,9 +582,9 @@
     },
     {
       "ticker": "AAL",
-      "score": 34.9,
+      "score": 35.0,
       "last_close": 11.72,
-      "rel_volume": 1.06,
+      "rel_volume": 1.07,
       "price_change_pct": -4.4,
       "gap_pct": -4.69,
       "st_msg_count": null,
@@ -628,25 +628,8 @@
       "cash_debt_ratio": 0.28,
       "insider_pct": 0.3,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 55,
+      "recent_dilution_filings_90d": 54,
       "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading | Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading | Asian Equities Traded in the US as American Depositary Receipts Rise in Tuesday Trading"
-    },
-    {
-      "ticker": "CAPR",
-      "score": 32.5,
-      "last_close": 1.96,
-      "rel_volume": 0.43,
-      "price_change_pct": -5.31,
-      "gap_pct": -5.8,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 113958544,
-      "float_shares": 49641737,
-      "cash_debt_ratio": 2.14,
-      "insider_pct": 9.4,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "CAPR Stock Hits Lowest Level In Over 6.5 Years — Oppenheimer Says Path To Deramiocel Approval Will Take ‘Several Years’ | Capricor Therapeutics Shares Slip After Oppenheimer Downgrades Stock Following FDA Rejection of Deramiocel | Nelson Peltz-Backed Janus Henderson Loads Up On ImmunityBio: IBRX Stake Worth More Than SLS, CAPR And IOVA Combined"
     },
     {
       "ticker": "WULF",
@@ -787,11 +770,21 @@
     },
     {
       "ticker": "GENI",
-      "score": 19.5,
+      "score": 20.0,
       "last_close": 5.83,
-      "rel_volume": 0.97,
+      "rel_volume": 1.02,
       "price_change_pct": 1.92,
       "gap_pct": 1.14,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "OPTU",
+      "score": 19.3,
+      "last_close": 0.705,
+      "rel_volume": 0.36,
+      "price_change_pct": -3.03,
+      "gap_pct": -2.98,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -846,22 +839,32 @@
       "short_volume_ratio_pct": null
     },
     {
+      "ticker": "BMBL",
+      "score": 14.7,
+      "last_close": 6.0,
+      "rel_volume": 1.26,
+      "price_change_pct": 0.0,
+      "gap_pct": 0.0,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "GRAB",
+      "score": 13.6,
+      "last_close": 2.78,
+      "rel_volume": 0.9,
+      "price_change_pct": -0.36,
+      "gap_pct": -1.08,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
       "ticker": "HNST",
       "score": 13.5,
       "last_close": 4.73,
       "rel_volume": 0.45,
       "price_change_pct": 1.72,
       "gap_pct": 1.51,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "GRAB",
-      "score": 13.1,
-      "last_close": 2.78,
-      "rel_volume": 0.85,
-      "price_change_pct": -0.36,
-      "gap_pct": -1.08,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
