@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-17T03:01:53.627702+00:00",
+  "last_updated_utc": "2026-12-17T10:47:24.260210+00:00",
   "tickers_scanned": 55,
   "results": [
     {
@@ -14,10 +14,10 @@
       "market_cap": 1359509504,
       "float_shares": 164742497,
       "cash_debt_ratio": 52.84,
-      "insider_pct": 11.7,
+      "insider_pct": 11.8,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Absci (ABSI) Stock Could Be Pricey As Hair Loss Trial News Lands | Cathie Wood Bought $50 Million of Absci the Day It Lost Over a Third of Its Value. I’d Wait | Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
+      "recent_news": "Absci Corp. (ABSI) Makes a Major Comeback. Here’s What Happened | Cathie Wood’s ARK Invest Loads Up On ABSI Stock For A Second Day, Offloads NVDA, AMZN, META, PLTR, SHOP | Absci (ABSI) Stock Could Be Pricey As Hair Loss Trial News Lands"
     },
     {
       "ticker": "BKV",
@@ -85,7 +85,7 @@
       "insider_pct": 0.2,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Endeavour Silver Agrees to $2.6 Billion First Majestic Deal at 32% Premium | News of the day: Oilpatch rebirth, immigration outflow, delivery startup expansion, performance improvement plans, silver miner acquisition and more | First Majestic Silver Stocks Tumble 13% After $2.6 Billion Endeavour Deal"
+      "recent_news": "First Majestic to acquire Endeavour Silver in $2.6bn deal | Endeavour Silver (EXK) Pops 16% on This New Multi-Billion-Dollar Deal | Endeavour Silver Agrees to $2.6 Billion First Majestic Deal at 32% Premium"
     },
     {
       "ticker": "SKIL",
@@ -136,7 +136,7 @@
       "insider_pct": 22.9,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "3 US Geothermal Stocks Retail Investors Are Screening After Fervo Energy News | Fervo Energy Stock Soars as U.S. Bets Billions on Geothermal Power | Trump administration backs clean geothermal power with $4.3-billion loan"
+      "recent_news": "US DOE backs Fervo’s geothermal expansion with conditional $4.8bn loan | US DOE backs Fervo’s geothermal expansion with conditional $4.8bn loan | Fervo Energy (FRVO) Scores a Multi-Billion-Dollar Boost. Shares Soar"
     },
     {
       "ticker": "PLAY",
@@ -153,7 +153,7 @@
       "insider_pct": 5.1,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 701,
-      "recent_news": "Dave & Buster’s Rallies From Near Pandemic-Era Lows: Is a Short Squeeze Next? | Why Dave & Buster's Stock Trounced the Market Today | Dave & Buster's Stock: 3 Key Takeaways Investors Should Know"
+      "recent_news": "Dave And Buster's Entertainment (PLAY) Stock Sees Fair Value Cut As Turnaround Questions Persist | Dave & Buster’s Rallies From Near Pandemic-Era Lows: Is a Short Squeeze Next? | Why Dave & Buster's Stock Trounced the Market Today"
     },
     {
       "ticker": "MAAS",
@@ -187,7 +187,7 @@
       "insider_pct": 0.8,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "Cabaletta’s stock crashes on CAR-T trial death | Update: Cabaletta Bio Shares Fall After Pausing Autoimmune Disease Trial Following Patient Death | Cabaletta halts testing of autoimmune cell therapy after patient death"
+      "recent_news": "Cabaletta Bio (CABA) Stock Fair Value Falls After RESET Trial Pause Spurs Analyst Caution | Cabaletta’s stock crashes on CAR-T trial death | Update: Cabaletta Bio Shares Fall After Pausing Autoimmune Disease Trial Following Patient Death"
     },
     {
       "ticker": "FLNC",
@@ -199,12 +199,12 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 1219416064,
-      "float_shares": 89164315,
+      "float_shares": 89154284,
       "cash_debt_ratio": 0.67,
       "insider_pct": 14.4,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem | Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire | Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order"
+      "recent_news": "What The Bulls Got Wrong Before Fluence Energy (FLNC) Fell 73% | Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem | Commerce Is Probing Battery Imports. Fluence, Enphase and Tesla Stock Are in the Line of Fire"
     },
     {
       "ticker": "IEP",
@@ -267,7 +267,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 678353088,
-      "float_shares": 107575784,
+      "float_shares": 107572340,
       "cash_debt_ratio": 0.69,
       "insider_pct": 8.6,
       "dilution_risk": "낮음",
@@ -357,7 +357,7 @@
       "insider_pct": 23.2,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "TeraWulf Soars 9% as 168 MW AI Data Center Lands “Within the Timeframes and Cost Parameters” | Baird Just Cut Its Nebius Target From $200 to $110 | Caught Out By TeraWulf's Fall? Here's What Bears Saw"
+      "recent_news": "218% Upside for CoreWeave? Oppenheimer Thinks So, and Here’s How | Why Is WULF Stock Rising Overnight? | TeraWulf Soars 9% as 168 MW AI Data Center Lands “Within the Timeframes and Cost Parameters”"
     },
     {
       "ticker": "SID",
