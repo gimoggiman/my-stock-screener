@@ -1,12 +1,12 @@
 {
-  "last_updated_utc": "2026-12-16T22:55:00.387123+00:00",
-  "tickers_scanned": 58,
+  "last_updated_utc": "2026-12-17T03:01:53.627702+00:00",
+  "tickers_scanned": 55,
   "results": [
     {
       "ticker": "ABSI",
       "score": 75.0,
       "last_close": 7.87,
-      "rel_volume": 3.17,
+      "rel_volume": 3.19,
       "price_change_pct": 14.81,
       "gap_pct": 12.25,
       "st_msg_count": null,
@@ -17,13 +17,64 @@
       "insider_pct": 11.7,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Cathie Wood Bought $50 Million of Absci the Day It Lost Over a Third of Its Value. I’d Wait | Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns | Veradermics (MANE) Could Be 23% Undervalued Following Rival Trial Results"
+      "recent_news": "Absci (ABSI) Stock Could Be Pricey As Hair Loss Trial News Lands | Cathie Wood Bought $50 Million of Absci the Day It Lost Over a Third of Its Value. I’d Wait | Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns"
+    },
+    {
+      "ticker": "BKV",
+      "score": 75.0,
+      "last_close": 9.49,
+      "rel_volume": 3.77,
+      "price_change_pct": -12.05,
+      "gap_pct": -9.68,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1006047424,
+      "float_shares": 30044113,
+      "cash_debt_ratio": 0.31,
+      "insider_pct": 67.1,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "BKV (BKV) Stock Fair Value Moves Lower After Eagle Ford Deal And Texas Project Revisions | BKV (BKV) Stock Looks Below Fair Value on Current Earnings | Why BKV Stock Bounced Back Today"
+    },
+    {
+      "ticker": "CANG",
+      "score": 75.0,
+      "last_close": 1.43,
+      "rel_volume": 6.93,
+      "price_change_pct": 36.19,
+      "gap_pct": 40.01,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 58661412,
+      "float_shares": 16564188,
+      "cash_debt_ratio": 0.28,
+      "insider_pct": 14.6,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Cango: 3 Key Takeaways for Long-Term Investors | Cango Returns to Profit as Bitcoin Gains Boost Earnings | Cango (CANG) Q3 2026 Earnings Call Transcript"
+    },
+    {
+      "ticker": "CSTE",
+      "score": 75.0,
+      "last_close": 0.19,
+      "rel_volume": 31.58,
+      "price_change_pct": -48.65,
+      "gap_pct": -49.41,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 6526993,
+      "float_shares": 19156115,
+      "cash_debt_ratio": 0.56,
+      "insider_pct": 34.0,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Caesarstone Files for Chapter 11 Bankruptcy, Secures Up to $35 Million in Financing and Warns of Limited Shareholder Recovery | Caesarstone shares plunge 61% on report of expected bankruptcy filing | After 20 Years Cutting Granite and Quartz Countertops, He’s Diagnosed With Silicosis at 57. Filing for Social Security Disability Pays His Full $2,800 Now, While Holding Out to Claim Retirement at 62 Locks In $1,960 for Life"
     },
     {
       "ticker": "EXK",
       "score": 75.0,
       "last_close": 7.79,
-      "rel_volume": 4.98,
+      "rel_volume": 5.02,
       "price_change_pct": 16.27,
       "gap_pct": 16.94,
       "st_msg_count": null,
@@ -34,14 +85,31 @@
       "insider_pct": 0.2,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "First Majestic Silver Stocks Tumble 13% After $2.6 Billion Endeavour Deal | First Majestic Silver to Acquire Endeavour in $2.6 Billion Deal, Enter Peru | First Majestic Silver agrees to buy Endeavour Silver for $2.6 billion"
+      "recent_news": "Endeavour Silver Agrees to $2.6 Billion First Majestic Deal at 32% Premium | News of the day: Oilpatch rebirth, immigration outflow, delivery startup expansion, performance improvement plans, silver miner acquisition and more | First Majestic Silver Stocks Tumble 13% After $2.6 Billion Endeavour Deal"
+    },
+    {
+      "ticker": "SKIL",
+      "score": 75.0,
+      "last_close": 3.65,
+      "rel_volume": 575.79,
+      "price_change_pct": 105.06,
+      "gap_pct": 92.7,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 33509388,
+      "float_shares": 4624571,
+      "cash_debt_ratio": 0.13,
+      "insider_pct": 14.6,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
+      "recent_news": "Skillsoft: 3 Key Takeaways for Long-Term Investors | Skillsoft Raises Fiscal 2027 Adjusted EBITDA Outlook on Cost Efficiencies, Oppenheimer Says | Skillsoft (SKIL) Q3 2027 Earnings Call Transcript"
     },
     {
       "ticker": "SRFM",
       "score": 75.0,
       "last_close": 0.376,
-      "rel_volume": 4.26,
-      "price_change_pct": 21.98,
+      "rel_volume": 4.27,
+      "price_change_pct": 22.08,
       "gap_pct": 26.62,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -49,8 +117,8 @@
       "float_shares": 116201443,
       "cash_debt_ratio": 0.12,
       "insider_pct": 18.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 5,
       "recent_news": "Exclusive-US airlines seek higher subsidies for small-town flights as fuel costs soar | What Surf Air Mobility (SRFM) Said on Its Q3 Earnings Call | Surf Air Mobility Inc (SRFM) Q3 2026 Earnings Call Highlights: Record Revenue and SurfOS ..."
     },
     {
@@ -84,7 +152,7 @@
       "cash_debt_ratio": 0.0,
       "insider_pct": 5.1,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 704,
+      "recent_dilution_filings_90d": 701,
       "recent_news": "Dave & Buster’s Rallies From Near Pandemic-Era Lows: Is a Short Squeeze Next? | Why Dave & Buster's Stock Trounced the Market Today | Dave & Buster's Stock: 3 Key Takeaways Investors Should Know"
     },
     {
@@ -185,8 +253,8 @@
       "float_shares": 86937682,
       "cash_debt_ratio": 0.02,
       "insider_pct": 33.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Samsara adds autonomous trucks to its safety and ELD tools | MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway | Atlas Energy Solutions Stock is Suddenly on Fire. You Can Thank the Short-Sellers."
     },
     {
@@ -205,23 +273,6 @@
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
       "recent_news": "GoodRx (GDRX) Stock Sees Fair Value Cut As Analysts Turn More Cautious | Hims & Hers Put Andrew Huberman on Its Board on Earnings Day. Down 37% in a Month, Can HIMS Get Back to $26? | Meta upgraded, Zillow downgraded: Wall Street's top analyst calls"
-    },
-    {
-      "ticker": "CCOI",
-      "score": 55.4,
-      "last_close": 3.355,
-      "rel_volume": 1.32,
-      "price_change_pct": 36.38,
-      "gap_pct": 33.94,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 171789024,
-      "float_shares": 45187520,
-      "cash_debt_ratio": 0.07,
-      "insider_pct": 4.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Cogent Communications Holdings (CCOI) Stock Sees Fair Value Cut As Refinancing Concerns Grow | Lumen Technologies' $700M PCF Win: Can Orders Keep Climbing? | Why Cogent (CCOI) International Revenue Trends Deserve Your Attention"
     },
     {
       "ticker": "STLA",
@@ -254,7 +305,7 @@
       "cash_debt_ratio": 0.82,
       "insider_pct": 2.1,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 84,
+      "recent_dilution_filings_90d": 82,
       "recent_news": "What ProPetro Holders Got Wrong Before The Slide | Is Solaris Energy Spending Too Much? | Why Is ProPetro (PUMP) Down 18.3% Since Last Earnings Report?"
     },
     {
@@ -262,7 +313,7 @@
       "score": 53.9,
       "last_close": 0.85,
       "rel_volume": 1.19,
-      "price_change_pct": 8.89,
+      "price_change_pct": 8.83,
       "gap_pct": 9.08,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -309,28 +360,28 @@
       "recent_news": "TeraWulf Soars 9% as 168 MW AI Data Center Lands “Within the Timeframes and Cost Parameters” | Baird Just Cut Its Nebius Target From $200 to $110 | Caught Out By TeraWulf's Fall? Here's What Bears Saw"
     },
     {
-      "ticker": "CERT",
-      "score": 52.1,
-      "last_close": 10.89,
-      "rel_volume": 1.04,
-      "price_change_pct": 9.89,
-      "gap_pct": 9.49,
+      "ticker": "SID",
+      "score": 52.2,
+      "last_close": 0.49,
+      "rel_volume": 1.05,
+      "price_change_pct": 11.36,
+      "gap_pct": 11.8,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 1661197824,
-      "float_shares": 111959230,
-      "cash_debt_ratio": 0.72,
-      "insider_pct": 2.7,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 19,
-      "recent_news": "Certara (CERT) Stock Looks Fully Priced Despite 11% Software Growth | Certara (CERT) Stock May Be Near Fair Value After A 63% Slump | Why Did Certara (CERT) Shares Climb After Its Latest Update?"
+      "market_cap": 655753472,
+      "float_shares": 632016375,
+      "cash_debt_ratio": 0.2,
+      "insider_pct": 0.0,
+      "dilution_risk": "주의",
+      "recent_dilution_filings_90d": 1,
+      "recent_news": "3 Things to Know About Siderúrgica Nacional's Q3 | National Steel Q3 Earnings Call Highlights | SID Q2 Earnings Miss on Higher Financial Costs, Revenues Rise Y/Y"
     },
     {
       "ticker": "SES",
       "score": 50.0,
       "last_close": 0.447,
       "rel_volume": 0.86,
-      "price_change_pct": 25.45,
+      "price_change_pct": 25.56,
       "gap_pct": 25.42,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -347,7 +398,7 @@
       "score": 47.6,
       "last_close": 0.45,
       "rel_volume": 0.65,
-      "price_change_pct": -13.44,
+      "price_change_pct": -13.46,
       "gap_pct": -12.49,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -356,49 +407,15 @@
       "cash_debt_ratio": 0.28,
       "insider_pct": 0.3,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 58,
+      "recent_dilution_filings_90d": 56,
       "recent_news": "What Investors Got Wrong About iQIYI Before A 70% Slide | Asian Equities Traded in the US as American Depositary Receipts Fall Sharply in Thursday Trading | Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading"
     },
     {
-      "ticker": "CSIQ",
-      "score": 46.9,
-      "last_close": 4.21,
-      "rel_volume": 0.59,
-      "price_change_pct": 8.51,
-      "gap_pct": 8.89,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 285845344,
-      "float_shares": 47617630,
-      "cash_debt_ratio": 0.16,
-      "insider_pct": 29.8,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "Canadian Solar (CSIQ) Stock Sees Fair Value Cut As Analysts Focus On Liquidity Risks | CSIQ, BHF Stocks Crash To New Multi-Year Lows – Here’s What Investors Are Watching | What Canadian Solar (CSIQ) Said on Its Q3 Earnings Call"
-    },
-    {
-      "ticker": "CABO",
-      "score": 46.3,
-      "last_close": 2.34,
-      "rel_volume": 0.54,
-      "price_change_pct": -24.03,
-      "gap_pct": -22.73,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 13292229,
-      "float_shares": 4533730,
-      "cash_debt_ratio": 0.2,
-      "insider_pct": 7.1,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
-      "recent_news": "Two more cable companies face Chapter 11 bankruptcy | Is Charter Stock Worth The Wait? | Why You Should Think About Charter Communications Differently Now?"
-    },
-    {
       "ticker": "HTZ",
-      "score": 45.8,
+      "score": 45.9,
       "last_close": 0.972,
       "rel_volume": 0.98,
-      "price_change_pct": 7.0,
+      "price_change_pct": 7.05,
       "gap_pct": 6.65,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -411,21 +428,21 @@
       "recent_news": "The \"Airport Terminal\" Portfolio: 3 Stocks You Walk Past Every Time You Travel for the Holidays | Hertz Sees Rising Demand for Flexible Holiday Travel Options | Market Chatter: Hertz Convertible Noteholders Hire Advisers Ahead of Billions in Maturities"
     },
     {
-      "ticker": "CAPR",
-      "score": 45.1,
-      "last_close": 1.43,
-      "rel_volume": 0.44,
-      "price_change_pct": -10.06,
-      "gap_pct": -10.38,
+      "ticker": "BLND",
+      "score": 45.8,
+      "last_close": 0.658,
+      "rel_volume": 2.2,
+      "price_change_pct": -3.94,
+      "gap_pct": -4.15,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 83143216,
-      "float_shares": 49641737,
-      "cash_debt_ratio": 2.14,
-      "insider_pct": 9.4,
+      "market_cap": 156877280,
+      "float_shares": 162929354,
+      "cash_debt_ratio": 22.99,
+      "insider_pct": 9.8,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Capricor names interim CEO on the heels of its 2nd FDA rejection | Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns | Capricor Therapeutics (CAPR) Stock Sees Fair Value Cut After FDA Setback And Analyst Revisions"
+      "recent_news": "Blend Labs Q3 Earnings Call Highlights | Blend Labs (BLND) Q3 2026 Earnings Call Transcript | Blend Labs Inc (BLND) (Q3 2026) Earnings Call Highlights: Autopilot Momentum and Record Deal ..."
     },
     {
       "ticker": "TE",
@@ -441,7 +458,7 @@
       "cash_debt_ratio": 0.06,
       "insider_pct": 12.6,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 50,
+      "recent_dilution_filings_90d": 49,
       "recent_news": "Can T1 Energy's Manufacturing Expansion Drive Its Next Phase of Growth? | Bipartisan Energy Bill Has Many Winners | First Solar Stock And Other U.S. Solar Names Facing New Trade Rules"
     },
     {
@@ -459,7 +476,7 @@
       "insider_pct": 13.2,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Upstart (UPST) Stock May Trade Below Fair Value On Earnings Power | Is Upstart Holdings (UPST) Cheap Following Its Automation Progress And Margin Turnaround? | SoFi Stock Eyes a 2027 Breakout: Is Now the Time to Buy the Dip?"
+      "recent_news": "Why Upstart Holdings Stock Is In Focus As Loan Automation Lifts Margins | Upstart (UPST) Stock May Trade Below Fair Value On Earnings Power | Is Upstart Holdings (UPST) Cheap Following Its Automation Progress And Margin Turnaround?"
     },
     {
       "ticker": "NAT",
@@ -475,7 +492,7 @@
       "cash_debt_ratio": 0.31,
       "insider_pct": 5.8,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 38,
+      "recent_dilution_filings_90d": 35,
       "recent_news": "Sector Update: Energy Stocks Higher Pre-Bell Wednesday | Nordic American Tankers’ Vice Chair Bought $1.37 Million Worth of Shares as Tanker Rates Nearly Doubled | What Nordic American Tankers Stock Earnings Jump Means For Shareholders"
     },
     {
@@ -492,7 +509,7 @@
       "cash_debt_ratio": 0.42,
       "insider_pct": 9.8,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 4,
+      "recent_dilution_filings_90d": 2,
       "recent_news": "GoPro: Q3 Earnings Snapshot | GoPro: A Brand That Ran Out of Runway | S&P 500, Nasdaq Futures Rise Premarket — CRWV, GPRO, SPCX, NVDA, NLST Stocks In Focus"
     },
     {
@@ -508,8 +525,8 @@
       "float_shares": 281797138,
       "cash_debt_ratio": 0.21,
       "insider_pct": 10.6,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Dick's Sporting Goods vs. Uber Technologies: Which Stock Is a Better Buy for 2027? | Under Armour Stock Is Back to 2010 Prices, and 38% of Its Float Is Sold Short | Under Armour (UA) Loses 11% on Years of Sinking Sales. Can It Turn Things Around?"
     },
     {
@@ -599,9 +616,9 @@
     },
     {
       "ticker": "PCG",
-      "score": 33.6,
+      "score": 35.1,
       "last_close": 14.43,
-      "rel_volume": 1.88,
+      "rel_volume": 2.01,
       "price_change_pct": -2.3,
       "gap_pct": -2.4,
       "st_msg_count": null,
@@ -616,9 +633,9 @@
     },
     {
       "ticker": "IREN",
-      "score": 30.1,
+      "score": 30.2,
       "last_close": 12.29,
-      "rel_volume": 0.92,
+      "rel_volume": 0.93,
       "price_change_pct": 3.8,
       "gap_pct": 3.97,
       "st_msg_count": null,
@@ -629,7 +646,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far | Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller | BC-Most Active Stocks"
+      "recent_news": "How to Play IREN Stock as Nvidia Warns of Risks to Neocloud Partners | Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far | Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller"
     },
     {
       "ticker": "HBAN",
@@ -643,9 +660,9 @@
     },
     {
       "ticker": "NOK",
-      "score": 28.9,
+      "score": 29.0,
       "last_close": 7.69,
-      "rel_volume": 1.03,
+      "rel_volume": 1.04,
       "price_change_pct": 3.22,
       "gap_pct": 3.62,
       "st_msg_count": null,
@@ -682,12 +699,12 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "IRWD",
-      "score": 22.8,
-      "last_close": 5.89,
-      "rel_volume": 0.75,
-      "price_change_pct": -2.81,
-      "gap_pct": -2.81,
+      "ticker": "BCRX",
+      "score": 23.3,
+      "last_close": 7.16,
+      "rel_volume": 1.4,
+      "price_change_pct": -1.24,
+      "gap_pct": -1.66,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -723,9 +740,9 @@
     },
     {
       "ticker": "INTR",
-      "score": 19.2,
+      "score": 19.5,
       "last_close": 3.83,
-      "rel_volume": 0.73,
+      "rel_volume": 0.75,
       "price_change_pct": -2.05,
       "gap_pct": -2.3,
       "st_msg_count": null,
@@ -752,16 +769,6 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "HE",
-      "score": 15.6,
-      "last_close": 7.41,
-      "rel_volume": 0.78,
-      "price_change_pct": -1.33,
-      "gap_pct": -1.26,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "F",
       "score": 15.1,
       "last_close": 11.43,
@@ -782,31 +789,11 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "VISN",
-      "score": 13.7,
-      "last_close": 4.17,
-      "rel_volume": 0.44,
-      "price_change_pct": 1.71,
-      "gap_pct": 1.71,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "OPTU",
-      "score": 13.0,
-      "last_close": 0.429,
-      "rel_volume": 0.55,
-      "price_change_pct": 1.81,
-      "gap_pct": -0.49,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "OPEN",
-      "score": 12.6,
+      "score": 12.7,
       "last_close": 0.915,
       "rel_volume": 0.79,
-      "price_change_pct": -1.04,
+      "price_change_pct": -1.08,
       "gap_pct": 0.08,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
@@ -828,16 +815,6 @@
       "rel_volume": 0.69,
       "price_change_pct": -0.6,
       "gap_pct": -0.6,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "KURA",
-      "score": 9.6,
-      "last_close": 6.62,
-      "rel_volume": 0.82,
-      "price_change_pct": 0.0,
-      "gap_pct": 0.0,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     }
