@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-19T15:22:41.876842+00:00",
+  "last_updated_utc": "2026-12-19T19:31:27.268459+00:00",
   "tickers_scanned": 57,
   "results": [
     {
@@ -51,7 +51,7 @@
       "insider_pct": 3.4,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 2,
-      "recent_news": "SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape | BC-Most Active Stocks | SEALSQ (LAES) Launches A $150 Million Offering, Is The Stock Overvalued?"
+      "recent_news": "What Could SEALSQ (LAES) Change With Its Post Quantum Chip Partnership? | SEALSQ Targets $50 Million in 2027 Revenue as Texas Instruments Deal Takes Shape | BC-Most Active Stocks"
     },
     {
       "ticker": "NMRA",
@@ -238,7 +238,7 @@
       "insider_pct": 0.7,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Can BBAI Turn Its New Airport Screening Approval Into Wider Sales? | Is BBAI Worth Buying as Software Growth Meets a Demanding Valuation? | BBAI Dips 42.9% in 3 Months as AI Growth Meets Persistent Cash Burn"
+      "recent_news": "Has BigBear.ai Holdings (BBAI) Priced In Too Much Sales Hope? | Can BBAI Turn Its New Airport Screening Approval Into Wider Sales? | Is BBAI Worth Buying as Software Growth Meets a Demanding Valuation?"
     },
     {
       "ticker": "CLF",
@@ -289,7 +289,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "Rigetti Computing (RGTI) Stock Looks Overvalued Against Industry Book Value | Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch | Rigetti Computing Stock Is Skyrocketing Today"
+      "recent_news": "Quantum Computing Inc. Is Down 57% From Its May High and Trades Near Its Cash. Time to Buy? | Rigetti Computing (RGTI) Stock Looks Overvalued Against Industry Book Value | Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch"
     },
     {
       "ticker": "QBTS",
@@ -306,7 +306,7 @@
       "insider_pct": 2.2,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "Why D-Wave Quantum Stock Popped Today | Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch | IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+      "recent_news": "Quantum Computing Inc. Is Down 57% From Its May High and Trades Near Its Cash. Time to Buy? | Why D-Wave Quantum Stock Popped Today | Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch"
     },
     {
       "ticker": "BTU",
@@ -527,7 +527,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "ATB Cormark’s $50 Target Says Riot Platforms’ Selloff Went Too Far | IREN’s New 600 MW Roscoe Site and Batch Zero Approvals. Plus, an Interview with Hut 8 CEO Asher Genoot | IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail"
+      "recent_news": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do | ATB Cormark’s $50 Target Says Riot Platforms’ Selloff Went Too Far | IREN’s New 600 MW Roscoe Site and Batch Zero Approvals. Plus, an Interview with Hut 8 CEO Asher Genoot"
     },
     {
       "ticker": "RUN",
@@ -765,7 +765,7 @@
       "insider_pct": 14.4,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Management Outlook Reduction Triggers Sharp Sell-Off in Fluence Energy (FLNC) | What The Bulls Got Wrong Before Fluence Energy (FLNC) Fell 73% | Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem"
+      "recent_news": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall? | Management Outlook Reduction Triggers Sharp Sell-Off in Fluence Energy (FLNC) | What The Bulls Got Wrong Before Fluence Energy (FLNC) Fell 73%"
     },
     {
       "ticker": "JMIA",
