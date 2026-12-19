@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-19T09:53:47.638944+00:00",
+  "last_updated_utc": "2026-12-19T15:22:41.876842+00:00",
   "tickers_scanned": 57,
   "results": [
     {
@@ -11,13 +11,13 @@
       "gap_pct": 9.14,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 7467050496,
+      "market_cap": 7428760064,
       "float_shares": 582742992,
       "cash_debt_ratio": 1.82,
       "insider_pct": 0.3,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 333,
-      "recent_news": "BlackBerry stock just set a 5-year high that has nothing to do with smartphones | News of the day: Digital disruption, retail sales, BlackBerry shares, stock valuations, AI-produced TFSA strategy and more | Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge"
+      "recent_news": "3 Things to Know About BlackBerry's Q3 | News of the day: Digital disruption, retail sales, BlackBerry shares, stock valuations, AI-produced TFSA strategy and more | Stock Market Today: Dow Jumps 600, Nasdaq Extends Rally; BlackBerry, Carnival Surge"
     },
     {
       "ticker": "CSTE",
@@ -153,7 +153,7 @@
       "insider_pct": 46.3,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 9,
-      "recent_news": "TMC Stock: An Insider Bought $1.9 Million Under $2 a Share | Why Is TMC the metals company Stock Surging Today? | TMC shares jump 13% after NOAA certifies deep-sea mining application"
+      "recent_news": "TMC Is One Step Closer to Deep-Sea Mining—What Could It Mean for the Stock? | TMC Stock: An Insider Bought $1.9 Million Under $2 a Share | Why Is TMC the metals company Stock Surging Today?"
     },
     {
       "ticker": "QDEL",
@@ -187,7 +187,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 10,
-      "recent_news": "BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback? | NuScale Soars 15% as Nuclear Stocks Rally: White House Adviser Hails “The New American Nuclear Renaissance” | Oklo Expands Nuclear Fuel Alliance: Can It Fuel Long-Term Growth?"
+      "recent_news": "Nuclear Stock newcleo Soars 61% in a Day | “The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More? | BWX Technologies vs. Oklo: Which Nuclear Stock Is the Better Buy After NuScale's Setback?"
     },
     {
       "ticker": "LUMN",
@@ -493,7 +493,7 @@
       "insider_pct": 23.2,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "TeraWulf (WULF) Stock Sees Modest Fair Value Cut As Financing Risks Shape Analyst Views | Could TeraWulf Actually Climb 124%? Or Is Needham Totally Wrong? | Anthropic is helping pay a Bitcoin miner's interest bill"
+      "recent_news": "6 Big Funds Bought TeraWulf Last Quarter. It’s Down 24% Since. Time to Buy? | TeraWulf (WULF) Stock Sees Modest Fair Value Cut As Financing Risks Shape Analyst Views | Could TeraWulf Actually Climb 124%? Or Is Needham Totally Wrong?"
     },
     {
       "ticker": "BLND",
@@ -527,7 +527,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "IREN’s New 600 MW Roscoe Site and Batch Zero Approvals. Plus, an Interview with Hut 8 CEO Asher Genoot | IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail | Texas Plans to Delay Data Center Reviews. IREN’s 2GW Sweetwater Hub Is “Considered Baseload”"
+      "recent_news": "ATB Cormark’s $50 Target Says Riot Platforms’ Selloff Went Too Far | IREN’s New 600 MW Roscoe Site and Batch Zero Approvals. Plus, an Interview with Hut 8 CEO Asher Genoot | IREN Stock’s Massive Sell-Off May Be Overlooking One Key Detail"
     },
     {
       "ticker": "RUN",
@@ -578,7 +578,7 @@
       "insider_pct": 20.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 12,
-      "recent_news": "FMC: 3 Key Takeaways for Long-Term Investors | KeyBanc Gives FMC (FMC) One More Year. Then What? | Should You Buy Nutrien Stock For Its Cash?"
+      "recent_news": "Scotts Miracle-Gro Yields 5% After Falling 60% in 5 Years. Retirees Should Know What’s Behind These Lawn and Crop Dividends | FMC: 3 Key Takeaways for Long-Term Investors | KeyBanc Gives FMC (FMC) One More Year. Then What?"
     },
     {
       "ticker": "AESI",
