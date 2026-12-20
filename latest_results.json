@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T14:05:23.323171+00:00",
+  "last_updated_utc": "2026-12-20T19:03:51.445008+00:00",
   "tickers_scanned": 57,
   "results": [
     {
@@ -17,7 +17,7 @@
       "insider_pct": 0.3,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 333,
-      "recent_news": "BlackBerry (TSX:BB) Stock Fair Value Rises After QNX Strength Lifts Analyst Targets | 3 Things to Know About BlackBerry's Q3 | News of the day: Digital disruption, retail sales, BlackBerry shares, stock valuations, AI-produced TFSA strategy and more"
+      "recent_news": "BlackBerry Stock Has Quadrupled Since March. Time to Take Profits? | BlackBerry (TSX:BB) Stock Fair Value Rises After QNX Strength Lifts Analyst Targets | 3 Things to Know About BlackBerry's Q3"
     },
     {
       "ticker": "CSTE",
@@ -527,7 +527,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions | IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70? | CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?"
+      "recent_news": "IREN Stock Jumps 7.5% as 3.2 GW of Texas Projects Get Base Load Status | Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions | IREN Is Down 80% From Its June High. What Will It Take to Get Back to $70?"
     },
     {
       "ticker": "RUN",
@@ -544,7 +544,7 @@
       "insider_pct": 2.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 650,
-      "recent_news": "Highland Electric Fleets adding edge compute to school bus yards | Can Sunrun Turn New Battery Market Access Into Lasting Grid Income? | Should You Buy RUN for Its Discount Despite Cash Funding Pressures?"
+      "recent_news": "Why Sunrun (RUN) Fell 58% Even As Profit Rose | Highland Electric Fleets adding edge compute to school bus yards | Can Sunrun Turn New Battery Market Access Into Lasting Grid Income?"
     },
     {
       "ticker": "SLDP",
