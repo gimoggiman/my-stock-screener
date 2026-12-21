@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T23:04:35.533082+00:00",
+  "last_updated_utc": "2026-12-21T04:01:44.523142+00:00",
   "tickers_scanned": 57,
   "results": [
     {
@@ -16,7 +16,7 @@
       "cash_debt_ratio": 1.75,
       "insider_pct": 0.3,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 333,
+      "recent_dilution_filings_90d": 325,
       "recent_news": "BlackBerry Stock Has Quadrupled Since March. Time to Take Profits? | BlackBerry (TSX:BB) Stock Fair Value Rises After QNX Strength Lifts Analyst Targets | 3 Things to Know About BlackBerry's Q3"
     },
     {
@@ -168,8 +168,8 @@
       "float_shares": 62410010,
       "cash_debt_ratio": 0.05,
       "insider_pct": 0.9,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "What Investors Overlooked Before QuidelOrtho Fell 74% | January-effect small-cap tax-loss rebound candidates for 2027 | Why Is QuidelOrtho (QDEL) Down 37.8% Since Last Earnings Report?"
     },
     {
@@ -289,7 +289,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "Quantum Computing Inc. Is Down 57% From Its May High and Trades Near Its Cash. Time to Buy? | Rigetti Computing (RGTI) Stock Looks Overvalued Against Industry Book Value | Rigetti and Other Quantum Stocks Suddenly Rebounded After a Rough Patch"
+      "recent_news": "Quantum Computing Inc. Is Down 57% From Its May High and Trades Near Its Cash. Time to Buy? | Rigetti Computing (RGTI) Stock Looks Overvalued Against Industry Book Value | Rigetti Computing Stock Is Skyrocketing Today"
     },
     {
       "ticker": "QBTS",
@@ -373,7 +373,7 @@
       "cash_debt_ratio": 0.07,
       "insider_pct": 1.9,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2942,
+      "recent_dilution_filings_90d": 2896,
       "recent_news": "Uniti Group (UNIT) Stock Still Looks Undervalued As Shares Fell 75% | Uniti Group (UNIT) Rebounds Big After Nearing Rock Bottom | Why Uniti Group Fell Even As Sales Rose"
     },
     {
@@ -441,7 +441,7 @@
       "cash_debt_ratio": 0.3,
       "insider_pct": 5.1,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2576,
+      "recent_dilution_filings_90d": 2512,
       "recent_news": "Opendoor’s CEO Is Buying the Stock at 88 Cents | BC-Most Active Stocks | BC-Most Active Stocks"
     },
     {
@@ -543,7 +543,7 @@
       "cash_debt_ratio": 0.05,
       "insider_pct": 2.7,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 650,
+      "recent_dilution_filings_90d": 636,
       "recent_news": "Why Sunrun (RUN) Fell 58% Even As Profit Rose | Highland Electric Fleets adding edge compute to school bus yards | Can Sunrun Turn New Battery Market Access Into Lasting Grid Income?"
     },
     {
@@ -610,8 +610,8 @@
       "float_shares": 515021138,
       "cash_debt_ratio": 12.6,
       "insider_pct": 13.7,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 26,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "QuantumScape (QS) Stock Looks Fully Valued As Book Value Questions Linger | QuantumScape's Stock Has Declined 74% in 2026. Here's the Price That Would Finally Make Me a Buyer. | QuantumScape Could Turn $1,000 Into $10,000 if 1 Thing Happens by 2028"
     },
     {
@@ -661,8 +661,8 @@
       "float_shares": 215102810,
       "cash_debt_ratio": 0.16,
       "insider_pct": 2.6,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 5,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Dauch (DCH): Can $100 Million in Annualized Savings Unlock Einhorn’s Turnaround Bet? | Dauch (DCH) Stock Could Be Cheap As Cost Savings Come Into Focus | Dauch (DCH) Trades at Just 4× Estimated 2027 Earnings. What’s Holding It Back?"
     },
     {
@@ -780,8 +780,8 @@
       "float_shares": 103980541,
       "cash_debt_ratio": 4.6,
       "insider_pct": 11.6,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Wall Street Analysts Think Jumia Technologies (JMIA) Is a Good Investment: Is It? | Jumia Technologies (JMIA) Stock Sinks As Market Gains: What You Should Know | Jumia (JMIA) Stock Fair Value Falls As Analysts Reset Growth And Margin Views"
     },
     {
