@@ -1,7 +1,24 @@
 {
-  "last_updated_utc": "2026-12-22T03:01:24.328316+00:00",
+  "last_updated_utc": "2026-12-22T10:01:23.591019+00:00",
   "tickers_scanned": 62,
   "results": [
+    {
+      "ticker": "CARS",
+      "score": 75.0,
+      "last_close": 16.93,
+      "rel_volume": 14.38,
+      "price_change_pct": 31.96,
+      "gap_pct": 31.96,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 881645824,
+      "float_shares": 43101699,
+      "cash_debt_ratio": 0.15,
+      "insider_pct": 13.5,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 78,
+      "recent_news": "Capital One Financial to Buy Cars.com in $993 Million Deal | Capital One Financial (COF) Agreed A $1 Billion All Cash Acquisition | Capital One to acquire Cars.com as Americans borrow more and for longer to buy vehicles"
+    },
     {
       "ticker": "CSTE",
       "score": 75.0,
@@ -32,8 +49,8 @@
       "float_shares": 100837701,
       "cash_debt_ratio": 0.37,
       "insider_pct": 10.6,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 4,
       "recent_news": "Top 3 Space Stocks To Watch In December 2026 | Lyntris stock rises after U.S. DoW orders armed MV-20 drones | What Really Drove Curtiss-Wright Stock Higher?"
     },
     {
@@ -49,9 +66,26 @@
       "float_shares": 13474614,
       "cash_debt_ratio": 39.24,
       "insider_pct": 17.3,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 18,
       "recent_news": "PetMed Express Inc (PETS) (Q2 2027) Earnings Call Highlights: New CEO Charts Multiyear ... | PetMed: Fiscal Q2 Earnings Snapshot | Cars.com (CARS) Q3 Earnings Surpass Estimates"
+    },
+    {
+      "ticker": "SANA",
+      "score": 75.0,
+      "last_close": 2.98,
+      "rel_volume": 3.44,
+      "price_change_pct": 31.86,
+      "gap_pct": 30.09,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 892912128,
+      "float_shares": 191161106,
+      "cash_debt_ratio": 2.0,
+      "insider_pct": 5.5,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 6,
+      "recent_news": "Sector Update: Healthcare Stocks Rise Late Afternoon | Sana Biotechnology Soars 29% on FDA Clearance for Type 1 Diabetes Trial: CEO Targets “A Functional Cure” | Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial"
     },
     {
       "ticker": "XE",
@@ -63,12 +97,12 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 4222144000,
-      "float_shares": 184500559,
+      "float_shares": 184851603,
       "cash_debt_ratio": 58.24,
-      "insider_pct": 70.3,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 3,
-      "recent_news": "Amazon's nuclear deal lights up Vistra and X-Energy stocks | Sector Update: Energy Stocks Gain Monday | Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct"
+      "insider_pct": 70.2,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
+      "recent_news": "Amazon's nuclear deal lights up Vistra and X-Energy stocks | XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle | X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal"
     },
     {
       "ticker": "XRX",
@@ -100,9 +134,9 @@
       "float_shares": 66746370,
       "cash_debt_ratio": 6.36,
       "insider_pct": 0.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Why Mineralys Therapeutics Zoomed More Than 8% Higher Today | Sector Update: Healthcare Stocks Rise Late Afternoon | Mineralys Eyes ‘Early January’ Launch Of Its First-Ever FDA-Approved Drug – Retail Sees ‘Major Competitive Advantage’ Over AstraZeneca’s Baxfendy"
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 3,
+      "recent_news": "Mineralys (MLYS) Soars as Drug Inches Closer to Commercialization | Why Mineralys Therapeutics Zoomed More Than 8% Higher Today | Sector Update: Healthcare Stocks Rise Late Afternoon"
     },
     {
       "ticker": "AGLT",
@@ -119,7 +153,24 @@
       "insider_pct": 25.9,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 6,
-      "recent_news": "Is a Short Squeeze Brewing in Agility Robotics Stock? | Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders | Agility Robotics (AGLT) Explodes as Investors Eye This Multi-Billion-Dollar Opportunity"
+      "recent_news": "What’s Behind Agility Robotics’ (AGLT) Eye-Popping 57% Rally in Just 3 Days? | Is a Short Squeeze Brewing in Agility Robotics Stock? | Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders"
+    },
+    {
+      "ticker": "BOLD",
+      "score": 65.1,
+      "last_close": 0.431,
+      "rel_volume": 284.95,
+      "price_change_pct": 5.12,
+      "gap_pct": 7.51,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 341655,
+      "float_shares": 557422,
+      "cash_debt_ratio": null,
+      "insider_pct": 12.0,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 82,
+      "recent_news": "Why Did BOLD, BLZE, QNT Stocks Surge To 52-Week Highs Today | BOLD Stock Is Up 90% — Here's What's Behind The Biggest Rally In Company History | Boundless Bio, Inc. (BOLD) Upgraded to Buy: Here's Why"
     },
     {
       "ticker": "OPTU",
@@ -134,8 +185,8 @@
       "float_shares": 144410883,
       "cash_debt_ratio": 0.04,
       "insider_pct": 20.0,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "What The Bulls Got Wrong Before Optimum Communications (OPTU) Fell 71% | Giant cable TV and internet provider files Chapter 11 bankruptcy | Optimum’s former CEO stands to collect $15M for steering cable giant through bankruptcy"
     },
     {
@@ -151,9 +202,26 @@
       "float_shares": 126509289,
       "cash_debt_ratio": 7.17,
       "insider_pct": 4.3,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Advance in Monday Trading | Asian Equities Traded in the US as American Depositary Receipts Higher in Thursday Trading | Hesai (HSAI) Stock May Be 35% Undervalued On Cash Flow Potential"
+    },
+    {
+      "ticker": "CHGG",
+      "score": 62.9,
+      "last_close": 0.59,
+      "rel_volume": 1.96,
+      "price_change_pct": 22.92,
+      "gap_pct": 21.85,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 65034192,
+      "float_shares": 101739043,
+      "cash_debt_ratio": 3.54,
+      "insider_pct": 3.3,
       "dilution_risk": null,
       "recent_dilution_filings_90d": null,
-      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Advance in Monday Trading | Asian Equities Traded in the US as American Depositary Receipts Higher in Thursday Trading | Hesai (HSAI) Stock May Be 35% Undervalued On Cash Flow Potential"
+      "recent_news": "Chegg: 3 Key Takeaways for Long-Term Investors | Is Duolingo Stock Really Expensive? | Chegg Inc (CHGG) Q3 2026 Earnings Call Highlights: Debt-Free Balance Sheet Reset and ..."
     },
     {
       "ticker": "YSS",
@@ -182,7 +250,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 449028384,
-      "float_shares": 360415059,
+      "float_shares": 360418832,
       "cash_debt_ratio": 0.72,
       "insider_pct": 6.7,
       "dilution_risk": "높음",
@@ -204,7 +272,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
-      "recent_news": "What Next For Ondas Stock After The Jump? | Ondas Jumps 11% as Oppenheimer Calls the Army’s DZYNE Counter-Drone Pick a ‘Massive Win,’ Putting It on Track to Snap a Three-Month Losing Streak | Ondas Holdings Gains Momentum as Its Defense Drone Business Takes Flight"
+      "recent_news": "Ondas Inc. (ONDS) Extends Huge Gains After Scoring Major Regulatory Win | What Next For Ondas Stock After The Jump? | Ondas Jumps 11% as Oppenheimer Calls the Army’s DZYNE Counter-Drone Pick a ‘Massive Win,’ Putting It on Track to Snap a Three-Month Losing Streak"
     },
     {
       "ticker": "COUR",
@@ -221,7 +289,7 @@
       "insider_pct": 3.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
-      "recent_news": "Has Coursera (COUR) Fallen Far Enough To Trade At A Discount? | Stride vs. Coursera: Which Online Learning Stock is a Better Buy? | Coursera (COUR) Stock Fair Value Falls After Softer Guidance And Analyst Target Cuts"
+      "recent_news": "Coursera (COUR) Moves 9% Higher; This Multi-Million-Dollar Move May Explain Why | Has Coursera (COUR) Fallen Far Enough To Trade At A Discount? | Stride vs. Coursera: Which Online Learning Stock is a Better Buy?"
     },
     {
       "ticker": "RIVN",
@@ -256,6 +324,23 @@
       "dilution_risk": null,
       "recent_dilution_filings_90d": null,
       "recent_news": "ANNX Stock Falls 37% as Eye Drug Misses Goal in Phase III Study | Why Did ANNX Stock Slump 36% After-Hours? | ANNX Reports Positive Regulatory Updates for Tanruprubart in GBS"
+    },
+    {
+      "ticker": "NAVI",
+      "score": 56.1,
+      "last_close": 6.45,
+      "rel_volume": 1.38,
+      "price_change_pct": 18.13,
+      "gap_pct": 17.94,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 597748224,
+      "float_shares": 61793530,
+      "cash_debt_ratio": 0.02,
+      "insider_pct": 2.3,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 3,
+      "recent_news": "Navient Rewards Shareholders With Additional $100M Buyback Plan | The Loan Behind the Car, the Credit Card and the Student Debt: $90,000 Across These 3 Consumer Lenders Pays More Than $6,800 a Year | Navient (NAVI) Down 35.7% Since Last Earnings Report: Can It Rebound?"
     },
     {
       "ticker": "XPEV",
@@ -304,8 +389,8 @@
       "float_shares": 79042779,
       "cash_debt_ratio": 0.21,
       "insider_pct": 2.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Why Is Viavi Solutions (VIAV) Up 25.6% Since Last Earnings Report? | ADTRAN Holdings (ADTN) Down 2.4% Since Last Earnings Report: Can It Rebound? | Why Motorola's Premium Over Cisco Is Harder To Justify"
     },
     {
@@ -326,6 +411,23 @@
       "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Advance in Monday Trading | XPeng Is Down 59% From Its January High Despite Record Deliveries. Time to Buy? | Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening"
     },
     {
+      "ticker": "HUN",
+      "score": 54.1,
+      "last_close": 8.21,
+      "rel_volume": 1.67,
+      "price_change_pct": 6.9,
+      "gap_pct": 6.97,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1439495040,
+      "float_shares": 164805523,
+      "cash_debt_ratio": 0.15,
+      "insider_pct": 5.9,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 10,
+      "recent_news": "Huntsman (HUN) Stock Looks Fairly Valued As Cash Flow Recovers | Huntsman (HUN) Dropped, So What Is Behind The Latest Attention? | Huntsman: 3 Key Takeaways for Long-Term Investors"
+    },
+    {
       "ticker": "PL",
       "score": 53.5,
       "last_close": 14.14,
@@ -340,7 +442,7 @@
       "insider_pct": 1.1,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 33,
-      "recent_news": "Planet Labs Fell From $28 to $13 in 6 Months. Why a Navy Win Makes It a Buy Now | Should Planet Labs Stock Holders Be Worried Now? | 3 Stocks to Watch From the Satellite and Communication Industry"
+      "recent_news": "Zacks Industry Outlook Highlights Planet Labs, Telesat and Satellogic | Planet Labs Fell From $28 to $13 in 6 Months. Why a Navy Win Makes It a Buy Now | Should Planet Labs Stock Holders Be Worried Now?"
     },
     {
       "ticker": "XTND",
@@ -355,8 +457,8 @@
       "float_shares": 257539922,
       "cash_debt_ratio": 14.12,
       "insider_pct": 31.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "주의",
+      "recent_dilution_filings_90d": 1,
       "recent_news": "Cisco Systems (CSCO) Q1 Earnings and Revenues Beat Estimates | Xtend AI Robotics, Inc. (XTND) Forms 'Hammer Chart Pattern': Time for Bottom Fishing? | Vivid Seats Inc. (SEAT) Reports Q3 Loss, Misses Revenue Estimates"
     },
     {
@@ -374,7 +476,7 @@
       "insider_pct": 25.1,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices | Toyota Soars 5% as Goldman Sachs Names Toyota Its Top Global Auto Pick | Sector Update: Consumer Stocks Mixed Late Afternoon"
+      "recent_news": "3 Auto Stocks With Tariff Tailwinds Retail Investors Should Watch | Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices | Toyota Soars 5% as Goldman Sachs Names Toyota Its Top Global Auto Pick"
     },
     {
       "ticker": "TROX",
@@ -394,74 +496,6 @@
       "recent_news": "Tronox (TROX) Stock Sees Fair Value Cut As Analysts Flag Debt And TiO2 Pressure | Why Is Tronox Stock Sliding Today? | Where Tronox Goes After A 60% Drop"
     },
     {
-      "ticker": "PNNT",
-      "score": 51.1,
-      "last_close": 3.03,
-      "rel_volume": 1.89,
-      "price_change_pct": 5.94,
-      "gap_pct": 5.59,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 197847168,
-      "float_shares": null,
-      "cash_debt_ratio": 0.09,
-      "insider_pct": 3.4,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "PennantPark: 3 Key Takeaways for Long-Term Investors | PennantPark (PNNT) Q4 2026 Earnings Call Transcript | PennantPark Investment Corporation Q4 2026 Earnings Call Summary"
-    },
-    {
-      "ticker": "EBS",
-      "score": 51.0,
-      "last_close": 5.61,
-      "rel_volume": 0.94,
-      "price_change_pct": 12.2,
-      "gap_pct": 12.3,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 288439200,
-      "float_shares": 49373999,
-      "cash_debt_ratio": 0.34,
-      "insider_pct": 4.2,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 7,
-      "recent_news": "3 U.S. Biotech Stocks Riding The Onshoring Push Investors Should Watch | Emergent BioSolutions Inc (EBS) (Q3 2026) Earnings Call Highlights: Revenue Timing Weighs on ... | Emergent BioSolutions Inc. Q3 2026 Earnings Call Summary"
-    },
-    {
-      "ticker": "SKIL",
-      "score": 49.4,
-      "last_close": 5.26,
-      "rel_volume": 0.81,
-      "price_change_pct": 10.74,
-      "gap_pct": 12.42,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 48290244,
-      "float_shares": 4624571,
-      "cash_debt_ratio": 0.13,
-      "insider_pct": 14.6,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
-      "recent_news": "Skillsoft: 3 Key Takeaways for Long-Term Investors | Skillsoft Raises Fiscal 2027 Adjusted EBITDA Outlook on Cost Efficiencies, Oppenheimer Says | Skillsoft (SKIL) Q3 2027 Earnings Call Transcript"
-    },
-    {
-      "ticker": "ANVS",
-      "score": 48.6,
-      "last_close": 1.61,
-      "rel_volume": 0.74,
-      "price_change_pct": 8.05,
-      "gap_pct": 10.4,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 99856256,
-      "float_shares": 52290566,
-      "cash_debt_ratio": null,
-      "insider_pct": 16.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Annovis Bio Reports 44% Less Parkinson’s Disease Progression in Biomarker-Defined Subgroup Following Buntanetap Treatment | Annovis Bio Publishes Phase 3 Data Showing Cognitive Improvements With Buntanetap in Parkinson’s Patients With Amyloid Pathology | Annovis Bio (ANVS) Loses 26.5% in 4 Weeks, Here's Why a Trend Reversal May be Around the Corner"
-    },
-    {
       "ticker": "OLN",
       "score": 48.4,
       "last_close": 14.95,
@@ -474,8 +508,8 @@
       "float_shares": 113422017,
       "cash_debt_ratio": 0.06,
       "insider_pct": 0.4,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Olin (OLN) Stock Could Be Trading At A Discount To Sales | Huntsman: 3 Key Takeaways for Long-Term Investors | Olin: 3 Key Takeaways for Long-Term Investors"
     },
     {
@@ -493,7 +527,24 @@
       "insider_pct": 23.2,
       "dilution_risk": "주의",
       "recent_dilution_filings_90d": 1,
-      "recent_news": "Nebius Sinks 6% on Cantor Downgrade Over Capacity Delays: Analyst Calls 2027 “A Stock-Picking Year” | Jim Cramer: SpaceX Leases Nvidia Chips “to Google for a Fortune.” That Eases SpaceX’s Anthropic Risk | Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions"
+      "recent_news": "Jim Cramer Says Google-Backed TeraWulf Is A 'Real Good Spec' After Nearly 10% Slide This Year — 'I Would Take A Shot' | Nebius Sinks 6% on Cantor Downgrade Over Capacity Delays: Analyst Calls 2027 “A Stock-Picking Year” | Jim Cramer: SpaceX Leases Nvidia Chips “to Google for a Fortune.” That Eases SpaceX’s Anthropic Risk"
+    },
+    {
+      "ticker": "CABO",
+      "score": 46.2,
+      "last_close": 3.15,
+      "rel_volume": 0.53,
+      "price_change_pct": -16.67,
+      "gap_pct": -14.29,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 17893386,
+      "float_shares": 4533730,
+      "cash_debt_ratio": 0.2,
+      "insider_pct": 7.1,
+      "dilution_risk": "주의",
+      "recent_dilution_filings_90d": 1,
+      "recent_news": "Two more cable companies face Chapter 11 bankruptcy | Is Charter Stock Worth The Wait? | Why You Should Think About Charter Communications Differently Now?"
     },
     {
       "ticker": "IEP",
@@ -513,6 +564,23 @@
       "recent_news": "Carl Icahn’s Net Worth Fell Below $1 Billion in a Year His Own Company Declared More Than $1 Billion in Payouts to Him. Here’s What a 72-Year-Old Who Bought 1,000 Units for Income Got | Icahn Enterprises Stock Has The Bull Case Changed After Debt Buyback Offer | Carl Icahn Built a $26 Billion Fortune on Borrowed Money — Now His Debt Has Him Trapped"
     },
     {
+      "ticker": "TRLV",
+      "score": 45.9,
+      "last_close": 8.5,
+      "rel_volume": 2.13,
+      "price_change_pct": -3.95,
+      "gap_pct": -4.63,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1450368768,
+      "float_shares": 167705722,
+      "cash_debt_ratio": 0.56,
+      "insider_pct": 1.3,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Trulieve Cannabis (TRLV) Dropped, So What Is Driving Attention Now? | Cannabis Stocks Crater. Innovative Industrial Properties, Their Landlord, Already Lost 18% of Its Contracted Rent | U.S. cannabis stocks plunge 20% after judge rejects non-medical rescheduling"
+    },
+    {
       "ticker": "FMC",
       "score": 45.1,
       "last_close": 3.81,
@@ -525,60 +593,9 @@
       "float_shares": 123194474,
       "cash_debt_ratio": 0.17,
       "insider_pct": 20.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Scotts Miracle-Gro Yields 5% After Falling 60% in 5 Years. Retirees Should Know What’s Behind These Lawn and Crop Dividends | FMC: 3 Key Takeaways for Long-Term Investors | KeyBanc Gives FMC (FMC) One More Year. Then What?"
-    },
-    {
-      "ticker": "IHRT",
-      "score": 44.8,
-      "last_close": 0.398,
-      "rel_volume": 0.41,
-      "price_change_pct": 8.45,
-      "gap_pct": 9.2,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 61633004,
-      "float_shares": 144812576,
-      "cash_debt_ratio": 0.02,
-      "insider_pct": 6.8,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "iHeartMedia price target cut 80% by Bank of America after guidance downgrade | IHeartMedia's Debt Burden, Radio Headwinds Weigh on Outlook, BofA Says | iHeartMedia CEO Warns Major Advertisers Are Delaying Spending As Economic Uncertainty Bites"
-    },
-    {
-      "ticker": "MBC",
-      "score": 44.4,
-      "last_close": 5.43,
-      "rel_volume": 0.87,
-      "price_change_pct": 6.89,
-      "gap_pct": 6.79,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 1105259904,
-      "float_shares": 151998680,
-      "cash_debt_ratio": 0.09,
-      "insider_pct": 1.6,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 4,
-      "recent_news": "How Credit Relief At MasterBrand Has Changed Its Investment Story | MasterBrand (MBC) Tightens Credit Terms, Is The Stock Cheap Or A Value Trap? | MasterBrand (MBC) Stock Looks Like A Bargain On Its 62% Slump"
-    },
-    {
-      "ticker": "CAPR",
-      "score": 44.3,
-      "last_close": 1.45,
-      "rel_volume": 0.37,
-      "price_change_pct": -11.59,
-      "gap_pct": -10.67,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 84306064,
-      "float_shares": 49633016,
-      "cash_debt_ratio": 2.14,
-      "insider_pct": 9.5,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "Capricor names interim CEO on the heels of its 2nd FDA rejection | Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns | Capricor Therapeutics (CAPR) Stock Sees Fair Value Cut After FDA Setback And Analyst Revisions"
+      "recent_dilution_filings_90d": 12,
+      "recent_news": "Scotts Miracle-Gro Yields 5% After Falling 60% in 5 Years. Retirees Should Know What’s Behind These Lawn and Crop Dividends | FMC: 3 Key Takeaways for Long-Term Investors | KeyBanc Gives FMC (FMC) One More Year. Then What?"
     },
     {
       "ticker": "F",
@@ -598,23 +615,6 @@
       "recent_news": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices | General Motors Soars 6% as Goldman Sachs Favors GM, Sees 20% Auto Profit Jump in 2027 | Can a Potential Chinese Car Ban in the US Help Detroit Automakers?"
     },
     {
-      "ticker": "ADAM",
-      "score": 42.3,
-      "last_close": 4.86,
-      "rel_volume": 1.4,
-      "price_change_pct": 5.19,
-      "gap_pct": 5.19,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 438881056,
-      "float_shares": 84750101,
-      "cash_debt_ratio": 0.02,
-      "insider_pct": 6.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Adamas Trust: 3 Key Takeaways for Long-Term Investors | What Adamas Trust Bears Saw Before The Fall | Why Adamas Trust (ADAM) Stock Is Up Today: Mortgage REITs Rise as Yields Fall"
-    },
-    {
       "ticker": "GENI",
       "score": 41.5,
       "last_close": 6.8,
@@ -630,23 +630,6 @@
       "dilution_risk": null,
       "recent_dilution_filings_90d": null,
       "recent_news": "Genius Sports (GENI) Stock Looks Rich As Shares Fell 40% Over A Year | Genius Sports (GENI) Soars on Upbeat Outlook for Predictions Market | Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks"
-    },
-    {
-      "ticker": "CLNE",
-      "score": 40.8,
-      "last_close": 1.31,
-      "rel_volume": 0.97,
-      "price_change_pct": 5.65,
-      "gap_pct": 6.29,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 288849920,
-      "float_shares": 174299978,
-      "cash_debt_ratio": 0.46,
-      "insider_pct": 21.9,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "Penske adds Cummins X15N natural gas trucks to lease fleet | Clean Energy Fuels to Provide Renewable Natural Gas and Nationwide Fuelling Access for Penske Truck Leasing Customers | Why Fast-paced Mover Clean Energy Fuels (CLNE) Is a Great Choice for Value Investors"
     },
     {
       "ticker": "FLO",
@@ -678,26 +661,43 @@
       "float_shares": 169024544,
       "cash_debt_ratio": 0.42,
       "insider_pct": 10.3,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
       "recent_news": "GoPro: Q3 Earnings Snapshot | GoPro: A Brand That Ran Out of Runway | S&P 500, Nasdaq Futures Rise Premarket — CRWV, GPRO, SPCX, NVDA, NLST Stocks In Focus"
     },
     {
-      "ticker": "CNL",
-      "score": 36.2,
-      "last_close": 9.13,
-      "rel_volume": 0.65,
-      "price_change_pct": -5.49,
-      "gap_pct": -6.11,
+      "ticker": "PGEN",
+      "score": 37.8,
+      "last_close": 4.43,
+      "rel_volume": 0.9,
+      "price_change_pct": 5.73,
+      "gap_pct": 5.01,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 849991168,
-      "float_shares": 47559474,
-      "cash_debt_ratio": 25.73,
-      "insider_pct": 43.5,
+      "market_cap": 1588376320,
+      "float_shares": 195090630,
+      "cash_debt_ratio": 0.47,
+      "insider_pct": 12.6,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Capricor names interim CEO on the heels of its 2nd FDA rejection | Precigen (PGEN) Back In Focus Following PAPZIMEOS Coverage And An Undervalued Narrative | 3 Top Penny Stocks With At Least 3 Years Of Cash Runway"
+    },
+    {
+      "ticker": "NVAX",
+      "score": 35.0,
+      "last_close": 7.56,
+      "rel_volume": 0.82,
+      "price_change_pct": 5.15,
+      "gap_pct": 4.99,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1247468032,
+      "float_shares": 146252435,
+      "cash_debt_ratio": 2.11,
+      "insider_pct": 5.1,
       "dilution_risk": null,
       "recent_dilution_filings_90d": null,
-      "recent_news": "Collective Mining Stock Has Broad High Grade Gold Hits Has The Bull Case Changed? | Collective Mining (TSX:CNL) Stock Still Looks Overvalued After A 4.8x Run | Collective Mining (TSX:CNL) Drill Hits Put Its Valuation Case Back In Focus"
+      "recent_news": "Moderna vs. Sanofi: Which Stock Offers More Upside Potential? | Novavax (NVAX) Stock May Be Fully Priced Despite Its 96% Fall | Tenaya to offload gene therapy work; EyePoint cuts more staff"
     },
     {
       "ticker": "IREN",
@@ -714,7 +714,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "Nebius Is Down 63% From Its June High. Cantor Fitzgerald Just Downgraded It, and It’s Not About Demand | BC-Most Active Stocks | IREN Expands AI Cloud & Texas Power Projects: What's Next for the Stock?"
+      "recent_news": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals | Nebius Is Down 63% From Its June High. Cantor Fitzgerald Just Downgraded It, and It’s Not About Demand | BC-Most Active Stocks"
     },
     {
       "ticker": "IQ",
@@ -729,34 +729,27 @@
       "float_shares": 500821932,
       "cash_debt_ratio": 0.28,
       "insider_pct": 0.3,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 55,
       "recent_news": "iQIYI’s Path to Higher Profitability Could Be More Important Than Subscriber Growth | What Investors Got Wrong About iQIYI Before A 70% Slide | Asian Equities Traded in the US as American Depositary Receipts Fall Sharply in Thursday Trading"
     },
     {
-      "ticker": "IRWD",
-      "score": 31.1,
-      "last_close": 6.5,
-      "rel_volume": 1.06,
-      "price_change_pct": 3.5,
-      "gap_pct": 4.14,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 1075252096,
-      "float_shares": 136033059,
-      "cash_debt_ratio": 0.26,
-      "insider_pct": 3.2,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 4,
-      "recent_news": "Ironwood Pharmaceuticals (IRWD) Stock Could Be A Bargain At Today’s Price | Ironwood Pharmaceuticals (IRWD) Stock Fair Value Rises After Apraglutide Data And Q3 Beat | 5 Small Drug Stocks to Buy as Biotech Recovery Gains Momentum"
-    },
-    {
       "ticker": "BCRX",
-      "score": 26.7,
+      "score": 26.6,
       "last_close": 7.05,
       "rel_volume": 1.49,
       "price_change_pct": -1.81,
-      "gap_pct": -1.95,
+      "gap_pct": -1.88,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "BLND",
+      "score": 26.3,
+      "last_close": 0.678,
+      "rel_volume": 2.12,
+      "price_change_pct": 0.44,
+      "gap_pct": -0.1,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -791,22 +784,12 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "OI",
-      "score": 25.4,
-      "last_close": 3.96,
-      "rel_volume": 1.09,
-      "price_change_pct": 2.59,
-      "gap_pct": 2.46,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "CFFN",
-      "score": 17.5,
-      "last_close": 6.98,
-      "rel_volume": 1.03,
-      "price_change_pct": -1.13,
-      "gap_pct": -1.06,
+      "ticker": "KODK",
+      "score": 23.3,
+      "last_close": 10.2,
+      "rel_volume": 1.95,
+      "price_change_pct": 0.0,
+      "gap_pct": 0.29,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -861,6 +844,16 @@
       "short_volume_ratio_pct": null
     },
     {
+      "ticker": "CWH",
+      "score": 12.8,
+      "last_close": 4.54,
+      "rel_volume": 0.7,
+      "price_change_pct": -1.09,
+      "gap_pct": -0.65,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
       "ticker": "NU",
       "score": 12.4,
       "last_close": 12.87,
@@ -901,22 +894,22 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "INTR",
-      "score": 10.3,
-      "last_close": 4.055,
-      "rel_volume": 0.57,
-      "price_change_pct": -0.86,
-      "gap_pct": -0.49,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "NOK",
       "score": 9.6,
       "last_close": 8.37,
       "rel_volume": 0.72,
       "price_change_pct": 0.24,
       "gap_pct": -0.24,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "BMBL",
+      "score": 8.8,
+      "last_close": 6.03,
+      "rel_volume": 0.74,
+      "price_change_pct": 0.0,
+      "gap_pct": -0.08,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
