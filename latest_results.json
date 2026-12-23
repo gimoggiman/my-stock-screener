@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-23T03:05:13.003498+00:00",
+  "last_updated_utc": "2026-12-23T11:10:41.803065+00:00",
   "tickers_scanned": 67,
   "results": [
     {
@@ -73,42 +73,12 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "BLND",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 2.51,
-      "price_change_pct": NaN,
-      "gap_pct": -8.04,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "BMBL",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 0.65,
-      "price_change_pct": NaN,
-      "gap_pct": 0.08,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "BMNR",
       "score": NaN,
       "last_close": NaN,
       "rel_volume": 1.01,
       "price_change_pct": NaN,
       "gap_pct": 0.12,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "CABO",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 0.21,
-      "price_change_pct": NaN,
-      "gap_pct": -8.25,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -123,12 +93,32 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "CARS",
+      "ticker": "CAPR",
       "score": NaN,
       "last_close": NaN,
-      "rel_volume": 2.05,
+      "rel_volume": 0.34,
       "price_change_pct": NaN,
-      "gap_pct": 0.41,
+      "gap_pct": -5.86,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "CDXS",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 0.62,
+      "price_change_pct": NaN,
+      "gap_pct": 5.5,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "CFFN",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 1.26,
+      "price_change_pct": NaN,
+      "gap_pct": -1.86,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -153,6 +143,16 @@
       "short_volume_ratio_pct": null
     },
     {
+      "ticker": "CNL",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 0.5,
+      "price_change_pct": NaN,
+      "gap_pct": 2.74,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
       "ticker": "COUR",
       "score": NaN,
       "last_close": NaN,
@@ -169,16 +169,6 @@
       "rel_volume": 11.34,
       "price_change_pct": NaN,
       "gap_pct": -34.0,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "CWH",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 0.61,
-      "price_change_pct": NaN,
-      "gap_pct": 0.88,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -203,6 +193,16 @@
       "short_volume_ratio_pct": null
     },
     {
+      "ticker": "DOUG",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 0.62,
+      "price_change_pct": NaN,
+      "gap_pct": 12.22,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
       "ticker": "F",
       "score": NaN,
       "last_close": NaN,
@@ -218,7 +218,7 @@
       "last_close": NaN,
       "rel_volume": 0.7,
       "price_change_pct": NaN,
-      "gap_pct": -9.3,
+      "gap_pct": -9.23,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -283,16 +283,6 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "GTN",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 1.1,
-      "price_change_pct": NaN,
-      "gap_pct": 5.12,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "IEP",
       "score": NaN,
       "last_close": NaN,
@@ -309,6 +299,16 @@
       "rel_volume": 0.67,
       "price_change_pct": NaN,
       "gap_pct": 12.84,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "INTR",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 0.57,
+      "price_change_pct": NaN,
+      "gap_pct": -0.25,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -338,7 +338,17 @@
       "last_close": NaN,
       "rel_volume": 0.93,
       "price_change_pct": NaN,
-      "gap_pct": -8.89,
+      "gap_pct": -8.93,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "IRWD",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 0.55,
+      "price_change_pct": NaN,
+      "gap_pct": 0.85,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -423,22 +433,22 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "NPWR",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 1.16,
-      "price_change_pct": NaN,
-      "gap_pct": 5.84,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "NU",
       "score": NaN,
       "last_close": NaN,
       "rel_volume": 0.85,
       "price_change_pct": NaN,
       "gap_pct": 1.86,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "OI",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 0.92,
+      "price_change_pct": NaN,
+      "gap_pct": -0.13,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -513,22 +523,22 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "SECZ",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 0.7,
-      "price_change_pct": NaN,
-      "gap_pct": 6.5,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "SFIX",
       "score": NaN,
       "last_close": NaN,
       "rel_volume": 0.72,
       "price_change_pct": NaN,
       "gap_pct": 5.04,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "SKIL",
+      "score": NaN,
+      "last_close": NaN,
+      "rel_volume": 1.01,
+      "price_change_pct": NaN,
+      "gap_pct": 23.19,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -569,16 +579,6 @@
       "rel_volume": 0.93,
       "price_change_pct": NaN,
       "gap_pct": -0.97,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "TRLV",
-      "score": NaN,
-      "last_close": NaN,
-      "rel_volume": 1.79,
-      "price_change_pct": NaN,
-      "gap_pct": -4.82,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -634,11 +634,11 @@
     },
     {
       "ticker": "WEGZY",
-      "score": 24.5,
+      "score": 24.4,
       "last_close": 8.65,
       "rel_volume": 0.78,
       "price_change_pct": 4.22,
-      "gap_pct": -1.2,
+      "gap_pct": -1.14,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
