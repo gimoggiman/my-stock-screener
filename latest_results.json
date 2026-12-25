@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-25T11:57:38.046216+00:00",
+  "last_updated_utc": "2026-12-25T18:26:10.639676+00:00",
   "tickers_scanned": 66,
   "results": [
     {
@@ -51,7 +51,7 @@
       "insider_pct": 3.3,
       "dilution_risk": null,
       "recent_dilution_filings_90d": null,
-      "recent_news": "XPLR Infrastructure (XIFR) Stock May Be Overvalued As It Jumps 101% | NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal | Sector Update: Financial Stocks Rise in Afternoon Trading"
+      "recent_news": "NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout | Why NextEra Energy Could Make Sense To Own Through 3 ETFs | XPLR Infrastructure (XIFR) Scores a Huge Christmas Win as Shares Nearly Double"
     },
     {
       "ticker": "AGLT",
@@ -68,7 +68,7 @@
       "insider_pct": 25.2,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 6,
-      "recent_news": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing | 1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street’s Price Targets | How to Play the Agility Robotics Stock Rally After Its 24% Single-Day Surge"
+      "recent_news": "Santa Delivers Big Gains for Agility Robotics (AGLT) Investors | Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing | 1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street’s Price Targets"
     },
     {
       "ticker": "XRX",
@@ -136,7 +136,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
-      "recent_news": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract | ‘We Continue to Invest in New Counter-Drone Technologies,’ Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million | ONDS Secures US Army Counter-Drone Contract Worth Up To $500M — A Look At The Key Highlights"
+      "recent_news": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week | Ondas (ONDS) Stock Rockets Higher in a Christmas Rally | Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract"
     },
     {
       "ticker": "ENVX",
@@ -221,7 +221,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring | IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20? | Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside"
+      "recent_news": "Nebius Is Down 68% From Its June High. What Will It Take to Get Back to $290? | CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze | Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring"
     },
     {
       "ticker": "IEP",
@@ -255,7 +255,7 @@
       "insider_pct": 70.2,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
-      "recent_news": "X-Energy (XE) Catches the Santa Claus Rally Wave | Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy | Amazon Makes Major Nuclear Power Move to Fuel AI"
+      "recent_news": "X-Energy's Q3: An Early Permit and a 12-Unit Deal | X-Energy (XE) Catches the Santa Claus Rally Wave | Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy"
     },
     {
       "ticker": "HSAI",
@@ -270,8 +270,8 @@
       "float_shares": 126509289,
       "cash_debt_ratio": 7.17,
       "insider_pct": 4.3,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading | Is Hesai Stock Worth Buying as Growth Meets a Premium Valuation Now? | Hesai's Q3 Revenue Climbs as New Robotics Spending Weighs on Profit"
     },
     {
@@ -425,7 +425,7 @@
       "insider_pct": 29.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 9,
-      "recent_news": "MP Materials Sank on the China Truce. Trump’s Pledge to Sign the Chip Bill Could Reverse That | Why USA Rare Earth Stock Rose Today After Initially Being Down Big | USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”"
+      "recent_news": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight | USA Rare Earth Stock Is Down 42% in 2026. Bargain or Trap? | MP Materials Sank on the China Truce. Trump’s Pledge to Sign the Chip Bill Could Reverse That"
     },
     {
       "ticker": "OI",
@@ -476,7 +476,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 10,
-      "recent_news": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock. | Here's My View on NuScale Power Stock Going Into the New Year | Smart Money Managers Are Finding NuScale Power (SMR) an Attractive Pick"
+      "recent_news": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now | Should NuScale Investors Worry About a Reverse Split in 2027? | NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?"
     },
     {
       "ticker": "EROC",
