@@ -1,6 +1,6 @@
 {
-  "last_updated_utc": "2026-12-24T23:55:18.436758+00:00",
-  "tickers_scanned": 69,
+  "last_updated_utc": "2026-12-25T04:44:14.040647+00:00",
+  "tickers_scanned": 66,
   "results": [
     {
       "ticker": "RGP",
@@ -15,8 +15,8 @@
       "float_shares": 30185275,
       "cash_debt_ratio": 2.72,
       "insider_pct": 7.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally | Resources Connection Shares Skyrocket After $74 Million Business Sale | Resources Connection Stock Jumps After Hours on $74 Million Countsy Sale"
     },
     {
@@ -24,7 +24,7 @@
       "score": 75.0,
       "last_close": 0.183,
       "rel_volume": 919.2,
-      "price_change_pct": 69.54,
+      "price_change_pct": 69.44,
       "gap_pct": 70.28,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -32,8 +32,8 @@
       "float_shares": 26945755,
       "cash_debt_ratio": 0.13,
       "insider_pct": 55.6,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "BC-Most Active Stocks | Teads: 3 Key Takeaways for Long-Term Investors | Teads Holding Co (TEAD) (Q3 2026) Earnings Call Highlights: CTV Surges 37% While Revenue Slides ..."
     },
     {
@@ -49,8 +49,8 @@
       "float_shares": 81380990,
       "cash_debt_ratio": 0.08,
       "insider_pct": 3.3,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal | Sector Update: Financial Stocks Rise in Afternoon Trading | Sector Update: Energy Stocks Rise Thursday Afternoon"
     },
     {
@@ -59,15 +59,15 @@
       "last_close": 17.86,
       "rel_volume": 2.85,
       "price_change_pct": 22.83,
-      "gap_pct": 22.18,
+      "gap_pct": 21.84,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 4323725312,
       "float_shares": 210388210,
       "cash_debt_ratio": 3.73,
       "insider_pct": 25.9,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 6,
       "recent_news": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing | 1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street’s Price Targets | How to Play the Agility Robotics Stock Rally After Its 24% Single-Day Surge"
     },
     {
@@ -109,7 +109,7 @@
       "score": 54.7,
       "last_close": 0.37,
       "rel_volume": 1.26,
-      "price_change_pct": 8.79,
+      "price_change_pct": 8.82,
       "gap_pct": 8.28,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -192,9 +192,9 @@
     {
       "ticker": "ABR",
       "score": 49.0,
-      "last_close": 0.825,
+      "last_close": 0.83,
       "rel_volume": 0.77,
-      "price_change_pct": 13.03,
+      "price_change_pct": 13.7,
       "gap_pct": 11.4,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -229,7 +229,7 @@
       "last_close": 2.6,
       "rel_volume": 0.74,
       "price_change_pct": 8.79,
-      "gap_pct": 9.83,
+      "gap_pct": 10.04,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 1968099200,
@@ -253,8 +253,8 @@
       "float_shares": 184851603,
       "cash_debt_ratio": 58.24,
       "insider_pct": 70.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 3,
       "recent_news": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy | Amazon Makes Major Nuclear Power Move to Fuel AI | X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan"
     },
     {
@@ -270,8 +270,8 @@
       "float_shares": 126509289,
       "cash_debt_ratio": 7.17,
       "insider_pct": 4.3,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading | Is Hesai Stock Worth Buying as Growth Meets a Premium Valuation Now? | Hesai's Q3 Revenue Climbs as New Robotics Spending Weighs on Profit"
     },
     {
@@ -287,8 +287,8 @@
       "float_shares": 184841080,
       "cash_debt_ratio": 0.48,
       "insider_pct": 2.5,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 3,
       "recent_news": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore” | What Does Galaxy Digital (GLXY) Owe After The $100 Million Court Ruling? | $1.2 billion deal turns into $100 million breakup"
     },
     {
@@ -296,8 +296,8 @@
       "score": 46.9,
       "last_close": 0.425,
       "rel_volume": 0.59,
-      "price_change_pct": 10.29,
-      "gap_pct": 10.44,
+      "price_change_pct": 10.39,
+      "gap_pct": 10.42,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 91594880,
@@ -313,7 +313,7 @@
       "score": 46.8,
       "last_close": 0.553,
       "rel_volume": 0.58,
-      "price_change_pct": 8.2,
+      "price_change_pct": 8.22,
       "gap_pct": 9.1,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -330,7 +330,7 @@
       "score": 45.8,
       "last_close": 0.712,
       "rel_volume": 5.88,
-      "price_change_pct": -2.44,
+      "price_change_pct": -2.47,
       "gap_pct": -1.67,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -338,8 +338,8 @@
       "float_shares": 169024544,
       "cash_debt_ratio": 0.42,
       "insider_pct": 10.3,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
       "recent_news": "BC-Most Active Stocks | Bay Area-based camera company sees huge stock surges after influencer buys major stake | BC-Most Active Stocks"
     },
     {
@@ -356,7 +356,7 @@
       "cash_debt_ratio": 0.0,
       "insider_pct": 5.4,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 700,
+      "recent_dilution_filings_90d": 679,
       "recent_news": "Dave And Buster's Entertainment (PLAY) Stock Sees Fair Value Cut As Turnaround Questions Persist | Dave & Buster’s Rallies From Near Pandemic-Era Lows: Is a Short Squeeze Next? | Why Dave & Buster's Stock Trounced the Market Today"
     },
     {
@@ -378,10 +378,10 @@
     },
     {
       "ticker": "NMRA",
-      "score": 44.1,
+      "score": 44.0,
       "last_close": 0.209,
       "rel_volume": 0.56,
-      "price_change_pct": 7.23,
+      "price_change_pct": 7.18,
       "gap_pct": 9.23,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
@@ -389,26 +389,26 @@
       "float_shares": 113113043,
       "cash_debt_ratio": 1.6,
       "insider_pct": 25.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 5,
       "recent_news": "Neumora Therapeutics (NMRA) Stock Fair Value Moves Lower After Analyst Target Cuts | Biotech Options Buzz: UTHR, NMRA, EWTX | ANI Pharmaceuticals (ANIP) Appoints Henry Gosebruch To Its Board"
     },
     {
-      "ticker": "EMPD",
-      "score": 43.1,
-      "last_close": 1.78,
-      "rel_volume": 0.28,
-      "price_change_pct": 8.54,
-      "gap_pct": 7.93,
+      "ticker": "GLAS",
+      "score": 43.4,
+      "last_close": 1.16,
+      "rel_volume": 0.29,
+      "price_change_pct": -9.38,
+      "gap_pct": -9.77,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 47192936,
-      "float_shares": 16086463,
-      "cash_debt_ratio": 2.2,
-      "insider_pct": 24.0,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Empery Digital Sells All Its Bitcoin to Fund AI Data Center Push | Volcon Annual Meeting Pits Board Slate Against ATG Capital Nominees | The bitcoin-per-share dilution trap explained"
+      "market_cap": 116110328,
+      "float_shares": 78865938,
+      "cash_debt_ratio": 0.51,
+      "insider_pct": 7.3,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 5,
+      "recent_news": "Glass House Brands stock drops 9% amid leadership changes | Top Midday Gainers | Glass House Stock Doubles as Co-Founder Takes Over as CEO"
     },
     {
       "ticker": "USAR",
@@ -423,9 +423,9 @@
       "float_shares": 293305019,
       "cash_debt_ratio": 1.64,
       "insider_pct": 29.5,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply | USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It” | Stock Market Today, Dec. 24: USA Rare Earth Rises as U.S.-China Trade Remains in Focus"
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 9,
+      "recent_news": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply | Why USA Rare Earth Stock Rose Today After Initially Being Down Big | USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”"
     },
     {
       "ticker": "OI",
@@ -440,8 +440,8 @@
       "float_shares": 151944661,
       "cash_debt_ratio": 0.08,
       "insider_pct": 1.3,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "What O-I Glass Doubters Saw Before A 74% Fall | Are Options Traders Betting on a Big Move in OI Glass Stock? | Did O-I Glass's 67% Drop Catch You Out? What Investors Missed"
     },
     {
@@ -479,23 +479,6 @@
       "recent_news": "NuScale Lost Romania. Here's the 1 Thing I'm Watching in 2027 Before Deciding on the Stock. | Here's My View on NuScale Power Stock Going Into the New Year | Smart Money Managers Are Finding NuScale Power (SMR) an Attractive Pick"
     },
     {
-      "ticker": "BIOA",
-      "score": 38.0,
-      "last_close": 5.21,
-      "rel_volume": 0.73,
-      "price_change_pct": 5.89,
-      "gap_pct": 5.89,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 239443824,
-      "float_shares": 41641626,
-      "cash_debt_ratio": 103.9,
-      "insider_pct": 2.4,
-      "dilution_risk": "주의",
-      "recent_dilution_filings_90d": 1,
-      "recent_news": "BioAge Labs Says Phase 2 Trial of BGE-102 Meets Primary Endpoint | BioAge Labs, Inc. (BIOA) Reports Q3 Loss, Misses Revenue Estimates | Earnings Preview: BioAge Labs, Inc. (BIOA) Q3 Earnings Expected to Decline"
-    },
-    {
       "ticker": "EROC",
       "score": 37.9,
       "last_close": 8.77,
@@ -513,6 +496,23 @@
       "recent_news": "ERock's Q3: 3 Takeaways on Capacity and Cash | Argan And 2 AI Power Stocks To Watch | ERock (EROC) Faces Double Whammy From Investors, Short Seller"
     },
     {
+      "ticker": "SKIL",
+      "score": 37.5,
+      "last_close": 4.77,
+      "rel_volume": 0.16,
+      "price_change_pct": -6.84,
+      "gap_pct": -7.62,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 43791720,
+      "float_shares": 4624571,
+      "cash_debt_ratio": 0.13,
+      "insider_pct": 14.6,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
+      "recent_news": "Here Is Why Bargain Hunters Would Love Fast-paced Mover Skillsoft (SKIL) | Skillsoft: 3 Key Takeaways for Long-Term Investors | Skillsoft Raises Fiscal 2027 Adjusted EBITDA Outlook on Cost Efficiencies, Oppenheimer Says"
+    },
+    {
       "ticker": "CXM",
       "score": 36.6,
       "last_close": 5.83,
@@ -525,43 +525,26 @@
       "float_shares": 113797567,
       "cash_debt_ratio": 11.0,
       "insider_pct": 7.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Sprinklr (CXM) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates | Is Sprinklr (CXM) Still Cheap Given Its Cash Flow Outlook? | Sprinklr (CXM) Earnings And Buyback Update As Valuation Upside Stays In Focus"
     },
     {
-      "ticker": "KODK",
-      "score": 36.0,
-      "last_close": 11.16,
-      "rel_volume": 1.14,
-      "price_change_pct": 4.4,
-      "gap_pct": 4.77,
+      "ticker": "CNDT",
+      "score": 35.9,
+      "last_close": 0.773,
+      "rel_volume": 1.08,
+      "price_change_pct": 5.6,
+      "gap_pct": 3.07,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 1094796032,
-      "float_shares": 71651259,
-      "cash_debt_ratio": 2.35,
-      "insider_pct": 35.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
-      "recent_news": "Why investors are suddenly obsessed with 2 century-old analog brands | The 3 Biggest Takeaways From Eastman Kodak's Latest Earnings | Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again"
-    },
-    {
-      "ticker": "BLND",
-      "score": 33.8,
-      "last_close": 0.656,
-      "rel_volume": 1.12,
-      "price_change_pct": 4.03,
-      "gap_pct": 4.36,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 156400752,
-      "float_shares": 162967478,
-      "cash_debt_ratio": 22.99,
-      "insider_pct": 9.8,
+      "market_cap": 120388680,
+      "float_shares": 141952151,
+      "cash_debt_ratio": 0.28,
+      "insider_pct": 10.1,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "SpaceX upgraded, eBay downgraded: Wall Street's top analyst calls | Blend Labs (BLND) Stock Fair Value Moves Lower After Mixed Analyst Target Changes | Blend Labs Q3 Earnings Call Highlights"
+      "recent_news": "Zacks Industry Outlook Highlights Adecco, Barrett, Conduent and TriNet | 4 Outsourcing Stocks Worth Watching Despite Industry Setbacks | What Quarterhill (QTRH) Said on Its Q3 Earnings Call"
     },
     {
       "ticker": "CCOI",
@@ -594,7 +577,7 @@
       "cash_debt_ratio": 0.01,
       "insider_pct": 23.2,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 1257,
+      "recent_dilution_filings_90d": 1242,
       "recent_news": "FPA Multifamily, Draper & Kramer acquire Loop apartment towers amid strong rental demand | Safehold: 3 Key Takeaways for Long-Term Investors | Safehold Inc (SAFE) (Q3 2026) Earnings Call Highlights: Strong Balance Sheet and $9. ..."
     },
     {
@@ -618,6 +601,16 @@
       "short_volume_ratio_pct": null
     },
     {
+      "ticker": "PEPG",
+      "score": 28.5,
+      "last_close": 4.88,
+      "rel_volume": 0.19,
+      "price_change_pct": 5.17,
+      "gap_pct": 5.39,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
       "ticker": "UAMY",
       "score": 27.0,
       "last_close": 2.74,
@@ -629,11 +622,21 @@
     },
     {
       "ticker": "OPTU",
-      "score": 26.7,
+      "score": 26.6,
       "last_close": 0.53,
       "rel_volume": 0.34,
-      "price_change_pct": 3.33,
+      "price_change_pct": 3.31,
       "gap_pct": 6.58,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "SID",
+      "score": 26.4,
+      "last_close": 0.57,
+      "rel_volume": 0.17,
+      "price_change_pct": 5.56,
+      "gap_pct": 3.77,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -644,16 +647,6 @@
       "rel_volume": 0.56,
       "price_change_pct": 3.97,
       "gap_pct": 3.81,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "SID",
-      "score": 24.3,
-      "last_close": 0.566,
-      "rel_volume": 0.17,
-      "price_change_pct": 4.87,
-      "gap_pct": 3.77,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -688,16 +681,6 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "METC",
-      "score": 18.9,
-      "last_close": 6.88,
-      "rel_volume": 0.76,
-      "price_change_pct": 1.78,
-      "gap_pct": 2.37,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "COUR",
       "score": 18.3,
       "last_close": 4.08,
@@ -728,16 +711,6 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "TRLV",
-      "score": 15.1,
-      "last_close": 8.04,
-      "rel_volume": 0.54,
-      "price_change_pct": 1.13,
-      "gap_pct": 2.83,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "WULF",
       "score": 14.6,
       "last_close": 10.68,
@@ -764,6 +737,16 @@
       "rel_volume": 0.44,
       "price_change_pct": 1.71,
       "gap_pct": 1.71,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "TROX",
+      "score": 12.9,
+      "last_close": 1.86,
+      "rel_volume": 0.42,
+      "price_change_pct": 1.09,
+      "gap_pct": 2.45,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -828,16 +811,6 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "UPST",
-      "score": 9.8,
-      "last_close": 18.38,
-      "rel_volume": 0.59,
-      "price_change_pct": 0.71,
-      "gap_pct": 0.38,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "RIVN",
       "score": 8.3,
       "last_close": 13.15,
@@ -848,32 +821,32 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "INTR",
-      "score": 7.7,
-      "last_close": 4.07,
-      "rel_volume": 0.3,
-      "price_change_pct": 0.74,
-      "gap_pct": 0.99,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "HE",
-      "score": 7.6,
-      "last_close": 7.8,
-      "rel_volume": 0.25,
-      "price_change_pct": 0.91,
-      "gap_pct": 0.97,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "SOFI",
       "score": 6.8,
       "last_close": 13.36,
       "rel_volume": 0.45,
       "price_change_pct": 0.41,
       "gap_pct": 0.15,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "CAPR",
+      "score": 6.7,
+      "last_close": 1.4,
+      "rel_volume": 0.21,
+      "price_change_pct": -0.71,
+      "gap_pct": 1.06,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null
+    },
+    {
+      "ticker": "ULCC",
+      "score": 6.4,
+      "last_close": 8.285,
+      "rel_volume": 0.17,
+      "price_change_pct": 0.91,
+      "gap_pct": 0.85,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
@@ -898,32 +871,12 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "IQ",
-      "score": 5.3,
-      "last_close": 0.464,
-      "rel_volume": 0.16,
-      "price_change_pct": -0.69,
-      "gap_pct": -0.69,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "AAL",
       "score": 5.2,
       "last_close": 12.32,
       "rel_volume": 0.33,
       "price_change_pct": 0.33,
       "gap_pct": 0.16,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "VISN",
-      "score": 5.0,
-      "last_close": 4.59,
-      "rel_volume": 0.16,
-      "price_change_pct": 0.66,
-      "gap_pct": 0.55,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
