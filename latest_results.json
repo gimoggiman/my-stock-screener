@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-25T04:44:14.040647+00:00",
+  "last_updated_utc": "2026-12-25T11:57:38.046216+00:00",
   "tickers_scanned": 66,
   "results": [
     {
@@ -51,7 +51,7 @@
       "insider_pct": 3.3,
       "dilution_risk": null,
       "recent_dilution_filings_90d": null,
-      "recent_news": "NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal | Sector Update: Financial Stocks Rise in Afternoon Trading | Sector Update: Energy Stocks Rise Thursday Afternoon"
+      "recent_news": "XPLR Infrastructure (XIFR) Stock May Be Overvalued As It Jumps 101% | NextEra Energy (NEE) Will Keep 30% Of XPLR Infrastructure After $1.04 Billion Deal | Sector Update: Financial Stocks Rise in Afternoon Trading"
     },
     {
       "ticker": "AGLT",
@@ -63,9 +63,9 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 4323725312,
-      "float_shares": 210388210,
+      "float_shares": 210489888,
       "cash_debt_ratio": 3.73,
-      "insider_pct": 25.9,
+      "insider_pct": 25.2,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 6,
       "recent_news": "Agility Robotics (AGLT) Moves Digit Into Commercial Deployments Ahead Of SPAC Listing | 1 New Under-the-Radar Humanoid Robot Stock Just Blew Past Wall Street’s Price Targets | How to Play the Agility Robotics Stock Rally After Its 24% Single-Day Surge"
@@ -117,8 +117,8 @@
       "float_shares": 282984937,
       "cash_debt_ratio": 19.74,
       "insider_pct": 15.8,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 19,
       "recent_news": "What SES AI (SES) Bears Saw Before A 75% Drop | Wondering Why SES AI Fell 81%? Here's What The Bears Saw | SES AI: 3 Key Takeaways for Long-Term Investors"
     },
     {
@@ -221,7 +221,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20? | Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside | IREN Emerges as a Top 2027 Pick Despite Jim Cramer’s Skepticism"
+      "recent_news": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring | IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20? | Jefferies Cut Its TeraWulf Target to $12 From $14. It Still Sees Upside"
     },
     {
       "ticker": "IEP",
@@ -255,7 +255,7 @@
       "insider_pct": 70.2,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
-      "recent_news": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy | Amazon Makes Major Nuclear Power Move to Fuel AI | X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan"
+      "recent_news": "X-Energy (XE) Catches the Santa Claus Rally Wave | Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy | Amazon Makes Major Nuclear Power Move to Fuel AI"
     },
     {
       "ticker": "HSAI",
@@ -289,7 +289,7 @@
       "insider_pct": 2.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
-      "recent_news": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore” | What Does Galaxy Digital (GLXY) Owe After The $100 Million Court Ruling? | $1.2 billion deal turns into $100 million breakup"
+      "recent_news": "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains | Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore” | What Does Galaxy Digital (GLXY) Owe After The $100 Million Court Ruling?"
     },
     {
       "ticker": "CABA",
@@ -352,7 +352,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 329277536,
-      "float_shares": 26328250,
+      "float_shares": 26334180,
       "cash_debt_ratio": 0.0,
       "insider_pct": 5.4,
       "dilution_risk": "높음",
@@ -403,7 +403,7 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 116110328,
-      "float_shares": 78865938,
+      "float_shares": 78864937,
       "cash_debt_ratio": 0.51,
       "insider_pct": 7.3,
       "dilution_risk": "높음",
@@ -425,7 +425,7 @@
       "insider_pct": 29.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 9,
-      "recent_news": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply | Why USA Rare Earth Stock Rose Today After Initially Being Down Big | USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”"
+      "recent_news": "MP Materials Sank on the China Truce. Trump’s Pledge to Sign the Chip Bill Could Reverse That | Why USA Rare Earth Stock Rose Today After Initially Being Down Big | USA Rare Earth Soars 6% on Chip Bill Pledge: Trump Says “I’m Going to Sign It”"
     },
     {
       "ticker": "OI",
@@ -440,8 +440,8 @@
       "float_shares": 151944661,
       "cash_debt_ratio": 0.08,
       "insider_pct": 1.3,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
       "recent_news": "What O-I Glass Doubters Saw Before A 74% Fall | Are Options Traders Betting on a Big Move in OI Glass Stock? | Did O-I Glass's 67% Drop Catch You Out? What Investors Missed"
     },
     {
@@ -488,11 +488,11 @@
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 2424601088,
-      "float_shares": 19014769,
+      "float_shares": 20109764,
       "cash_debt_ratio": 14.51,
       "insider_pct": 20.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "ERock's Q3: 3 Takeaways on Capacity and Cash | Argan And 2 AI Power Stocks To Watch | ERock (EROC) Faces Double Whammy From Investors, Short Seller"
     },
     {
@@ -575,7 +575,7 @@
       "market_cap": 603283264,
       "float_shares": 53796488,
       "cash_debt_ratio": 0.01,
-      "insider_pct": 23.2,
+      "insider_pct": 22.8,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 1242,
       "recent_news": "FPA Multifamily, Draper & Kramer acquire Loop apartment towers amid strong rental demand | Safehold: 3 Key Takeaways for Long-Term Investors | Safehold Inc (SAFE) (Q3 2026) Earnings Call Highlights: Strong Balance Sheet and $9. ..."
