@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-25T23:18:51.853339+00:00",
+  "last_updated_utc": "2026-12-26T04:40:59.238800+00:00",
   "tickers_scanned": 65,
   "results": [
     {
@@ -83,8 +83,8 @@
       "float_shares": 121346514,
       "cash_debt_ratio": 0.1,
       "insider_pct": 10.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
       "recent_news": "Why investors are suddenly obsessed with 2 century-old analog brands | Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again | These 2 analog stocks are finishing the year on a hot streak, thanks to AI fears"
     },
     {
@@ -100,8 +100,8 @@
       "float_shares": 97439273,
       "cash_debt_ratio": 0.72,
       "insider_pct": 31.0,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Organigram Gets the Green Light to Buy Aurora Cannabis | Down 14.9% in 4 Weeks, Here's Why OrganiGram (OGI) Looks Ripe for a Turnaround | Organigram, Aurora Cannabis Secure Shareholder Approvals for Acquisition; January Closing Expected"
     },
     {
@@ -219,8 +219,8 @@
       "float_shares": 257539922,
       "cash_debt_ratio": 14.12,
       "insider_pct": 31.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "주의",
+      "recent_dilution_filings_90d": 1,
       "recent_news": "Cisco Systems (CSCO) Q1 Earnings and Revenues Beat Estimates | Xtend AI Robotics, Inc. (XTND) Forms 'Hammer Chart Pattern': Time for Bottom Fishing? | Vivid Seats Inc. (SEAT) Reports Q3 Loss, Misses Revenue Estimates"
     },
     {
@@ -236,8 +236,8 @@
       "float_shares": 47029037,
       "cash_debt_ratio": 0.32,
       "insider_pct": 3.9,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Beloved toy retailer's comeback draws cheers from billionaire twins | KEEL, CIFR, CORZ, GEMI, CLSK, RIOT — Keefe Bruyette Turns Cautious On Crypto Stocks, Slashes Price Targets As Quantum Fears Cloud 2027 Outlook | Tyler Winklevoss Says Zcash Is 'Leading The Way To A Post-Quantum World' But On-Chain Migration Remains Limited"
     },
     {
@@ -270,8 +270,8 @@
       "float_shares": 408125711,
       "cash_debt_ratio": 0.34,
       "insider_pct": 6.5,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 4,
       "recent_news": "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze | Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring | IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?"
     },
     {
@@ -287,8 +287,8 @@
       "float_shares": 98034055,
       "cash_debt_ratio": 0.34,
       "insider_pct": 0.0,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Icahn Enterprises (IEP) Stock Still Looks Undervalued Following Debt Restructuring Talks | Sector Update: Energy Stocks Mostly Lower Pre-Bell Thursday | Carl Icahn’s Firm Is on the Rocks"
     },
     {
@@ -338,8 +338,8 @@
       "float_shares": 184841080,
       "cash_debt_ratio": 0.48,
       "insider_pct": 2.5,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 3,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains | Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: “Too Cheap to Ignore” | What Does Galaxy Digital (GLXY) Owe After The $100 Million Court Ruling?"
     },
     {
@@ -389,8 +389,8 @@
       "float_shares": 169024544,
       "cash_debt_ratio": 0.42,
       "insider_pct": 10.3,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "BC-Most Active Stocks | Bay Area-based camera company sees huge stock surges after influencer buys major stake | BC-Most Active Stocks"
     },
     {
@@ -423,8 +423,8 @@
       "float_shares": 276201128,
       "cash_debt_ratio": 0.1,
       "insider_pct": 4.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 26,
       "recent_news": "NIO (NIO) Stock Still Looks Cheap As Shares Fell 91% | Can Goodyear's NIO Partnership Strengthen Its Premium Tire Push? | Goodyear (GT) Stock Sees Fair Value Cut As Analysts Reset Expectations"
     },
     {
@@ -440,8 +440,8 @@
       "float_shares": 113113043,
       "cash_debt_ratio": 1.6,
       "insider_pct": 25.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 5,
       "recent_news": "Neumora Therapeutics (NMRA) Stock Fair Value Moves Lower After Analyst Target Cuts | Biotech Options Buzz: UTHR, NMRA, EWTX | ANI Pharmaceuticals (ANIP) Appoints Henry Gosebruch To Its Board"
     },
     {
@@ -457,8 +457,8 @@
       "float_shares": 293305019,
       "cash_debt_ratio": 1.64,
       "insider_pct": 29.5,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 9,
       "recent_news": "USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight | USA Rare Earth Stock Is Down 42% in 2026. Bargain or Trap? | MP Materials Sank on the China Truce. Trump’s Pledge to Sign the Chip Bill Could Reverse That"
     },
     {
@@ -474,8 +474,8 @@
       "float_shares": 151944661,
       "cash_debt_ratio": 0.08,
       "insider_pct": 1.3,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "What O-I Glass Doubters Saw Before A 74% Fall | Are Options Traders Betting on a Big Move in OI Glass Stock? | Did O-I Glass's 67% Drop Catch You Out? What Investors Missed"
     },
     {
@@ -491,8 +491,8 @@
       "float_shares": 76967678,
       "cash_debt_ratio": 0.05,
       "insider_pct": 2.9,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 20,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "What Is The Biggest Threat To DIS Stock? | Six Flags Stock Sank 7% After CNN Said It Left Out or Played Down Severe X2 Coaster Injuries | Update: Market Chatter: Six Flags Failed to Report Serious X2 Roller Coaster Injuries to California Regulators"
     },
     {
@@ -525,8 +525,8 @@
       "float_shares": 20109764,
       "cash_debt_ratio": 14.51,
       "insider_pct": 20.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "ERock's Q3: 3 Takeaways on Capacity and Cash | Argan And 2 AI Power Stocks To Watch | ERock (EROC) Faces Double Whammy From Investors, Short Seller"
     },
     {
@@ -542,8 +542,8 @@
       "float_shares": 113797567,
       "cash_debt_ratio": 11.0,
       "insider_pct": 7.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Sprinklr (CXM) Q3 Earnings: How Key Metrics Compare to Wall Street Estimates | Is Sprinklr (CXM) Still Cheap Given Its Cash Flow Outlook? | Sprinklr (CXM) Earnings And Buyback Update As Valuation Upside Stays In Focus"
     },
     {
@@ -559,8 +559,8 @@
       "float_shares": 71651259,
       "cash_debt_ratio": 2.35,
       "insider_pct": 35.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Why investors are suddenly obsessed with 2 century-old analog brands | The 3 Biggest Takeaways From Eastman Kodak's Latest Earnings | Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again"
     },
     {
