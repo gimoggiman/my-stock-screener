@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T08:13:45.344825+00:00",
+  "last_updated_utc": "2026-12-27T15:53:05.793176+00:00",
   "tickers_scanned": 65,
   "results": [
     {
@@ -15,8 +15,8 @@
       "float_shares": 30185275,
       "cash_debt_ratio": 2.72,
       "insider_pct": 7.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally | Resources Connection Shares Skyrocket After $74 Million Business Sale | Resources Connection Stock Jumps After Hours on $74 Million Countsy Sale"
     },
     {
@@ -83,8 +83,8 @@
       "float_shares": 121346514,
       "cash_debt_ratio": 0.1,
       "insider_pct": 10.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
       "recent_news": "Why investors are suddenly obsessed with 2 century-old analog brands | Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again | These 2 analog stocks are finishing the year on a hot streak, thanks to AI fears"
     },
     {
@@ -100,8 +100,8 @@
       "float_shares": 97439273,
       "cash_debt_ratio": 0.72,
       "insider_pct": 31.0,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Organigram Gets the Green Light to Buy Aurora Cannabis | Down 14.9% in 4 Weeks, Here's Why OrganiGram (OGI) Looks Ripe for a Turnaround | Organigram, Aurora Cannabis Secure Shareholder Approvals for Acquisition; January Closing Expected"
     },
     {
@@ -117,8 +117,8 @@
       "float_shares": 250790573,
       "cash_debt_ratio": 0.96,
       "insider_pct": 5.8,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Is It Worth Investing in Humacyte, Inc. (HUMA) Based on Wall Street's Bullish Views? | Humacyte Publishes Preclinical BioVascular Pancreas Data Showing Sustained Beta-Cell Survival | Humacyte: 3 Key Takeaways for Long-Term Investors"
     },
     {
@@ -151,8 +151,8 @@
       "float_shares": 282984937,
       "cash_debt_ratio": 19.74,
       "insider_pct": 15.8,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 19,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "What SES AI (SES) Bears Saw Before A 75% Drop | Wondering Why SES AI Fell 81%? Here's What The Bears Saw | SES AI: 3 Key Takeaways for Long-Term Investors"
     },
     {
@@ -187,7 +187,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 3,
-      "recent_news": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week | Ondas (ONDS) Stock Rockets Higher in a Christmas Rally | Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract"
+      "recent_news": "MarketBeat Week in Review - 12/21 - 12/25 | Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week | Ondas (ONDS) Stock Rockets Higher in a Christmas Rally"
     },
     {
       "ticker": "ENVX",
@@ -270,9 +270,9 @@
       "float_shares": 408125711,
       "cash_debt_ratio": 0.34,
       "insider_pct": 6.5,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 4,
-      "recent_news": "CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze | Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring | IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?"
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
+      "recent_news": "Jim Chanos Asks Why Any “AI Business Wholly-Dependent” on Nvidia Should Trade Above It. That’s Bad News for CoreWeave | Why Nebius Stock Is Likely to Struggle in 2027 | CoreWeave’s Capacity Is “3x More Than Every Neocloud Combined,” Cantor Says. Scale Should Help It Win the Financing Squeeze"
     },
     {
       "ticker": "IEP",
@@ -406,8 +406,8 @@
       "float_shares": 26334180,
       "cash_debt_ratio": 0.0,
       "insider_pct": 5.4,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 679,
       "recent_news": "Dave And Buster's Entertainment (PLAY) Stock Sees Fair Value Cut As Turnaround Questions Persist | Dave & Buster’s Rallies From Near Pandemic-Era Lows: Is a Short Squeeze Next? | Why Dave & Buster's Stock Trounced the Market Today"
     },
     {
@@ -508,8 +508,8 @@
       "float_shares": 403703528,
       "cash_debt_ratio": 140.7,
       "insider_pct": 1.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 10,
       "recent_news": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now | Should NuScale Investors Worry About a Reverse Split in 2027? | NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?"
     },
     {
@@ -576,8 +576,8 @@
       "float_shares": 142176333,
       "cash_debt_ratio": 0.28,
       "insider_pct": 10.1,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Zacks Industry Outlook Highlights Adecco, Barrett, Conduent and TriNet | 4 Outsourcing Stocks Worth Watching Despite Industry Setbacks | What Quarterhill (QTRH) Said on Its Q3 Earnings Call"
     },
     {
