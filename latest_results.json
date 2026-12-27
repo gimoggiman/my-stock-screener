@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T01:12:05.077664+00:00",
+  "last_updated_utc": "2026-12-27T08:13:45.344825+00:00",
   "tickers_scanned": 65,
   "results": [
     {
@@ -15,8 +15,8 @@
       "float_shares": 30185275,
       "cash_debt_ratio": 2.72,
       "insider_pct": 7.7,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally | Resources Connection Shares Skyrocket After $74 Million Business Sale | Resources Connection Stock Jumps After Hours on $74 Million Countsy Sale"
     },
     {
@@ -32,8 +32,8 @@
       "float_shares": 26945755,
       "cash_debt_ratio": 0.13,
       "insider_pct": 55.6,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "BC-Most Active Stocks | Teads: 3 Key Takeaways for Long-Term Investors | Teads Holding Co (TEAD) (Q3 2026) Earnings Call Highlights: CTV Surges 37% While Revenue Slides ..."
     },
     {
@@ -83,8 +83,8 @@
       "float_shares": 121346514,
       "cash_debt_ratio": 0.1,
       "insider_pct": 10.1,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 2,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Why investors are suddenly obsessed with 2 century-old analog brands | Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again | These 2 analog stocks are finishing the year on a hot streak, thanks to AI fears"
     },
     {
@@ -406,8 +406,8 @@
       "float_shares": 26334180,
       "cash_debt_ratio": 0.0,
       "insider_pct": 5.4,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 679,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Dave And Buster's Entertainment (PLAY) Stock Sees Fair Value Cut As Turnaround Questions Persist | Dave & Buster’s Rallies From Near Pandemic-Era Lows: Is a Short Squeeze Next? | Why Dave & Buster's Stock Trounced the Market Today"
     },
     {
@@ -440,8 +440,8 @@
       "float_shares": 113113043,
       "cash_debt_ratio": 1.6,
       "insider_pct": 25.2,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 5,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Neumora Therapeutics (NMRA) Stock Fair Value Moves Lower After Analyst Target Cuts | Biotech Options Buzz: UTHR, NMRA, EWTX | ANI Pharmaceuticals (ANIP) Appoints Henry Gosebruch To Its Board"
     },
     {
@@ -525,8 +525,8 @@
       "float_shares": 23022366,
       "cash_debt_ratio": 14.51,
       "insider_pct": 20.2,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "ERock's Q3: 3 Takeaways on Capacity and Cash | Argan And 2 AI Power Stocks To Watch | ERock (EROC) Faces Double Whammy From Investors, Short Seller"
     },
     {
