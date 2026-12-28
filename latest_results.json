@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-28T00:36:12.892407+00:00",
+  "last_updated_utc": "2026-12-28T07:44:40.080411+00:00",
   "tickers_scanned": 65,
   "results": [
     {
@@ -100,8 +100,8 @@
       "float_shares": 97439273,
       "cash_debt_ratio": 0.72,
       "insider_pct": 31.0,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Organigram Gets the Green Light to Buy Aurora Cannabis | Down 14.9% in 4 Weeks, Here's Why OrganiGram (OGI) Looks Ripe for a Turnaround | Organigram, Aurora Cannabis Secure Shareholder Approvals for Acquisition; January Closing Expected"
     },
     {
@@ -137,23 +137,6 @@
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
       "recent_news": "How Much Does Blade Matter For Joby Stock In 2027? | Is It Too Early To Buy Archer Aviation Stock? | Archer Aviation's Real Bet Is Boeing's Drone Maker"
-    },
-    {
-      "ticker": "SES",
-      "score": 54.7,
-      "last_close": 0.37,
-      "rel_volume": 1.26,
-      "price_change_pct": 8.82,
-      "gap_pct": 8.28,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 131991832,
-      "float_shares": 282984937,
-      "cash_debt_ratio": 19.74,
-      "insider_pct": 15.8,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 19,
-      "recent_news": "What SES AI (SES) Bears Saw Before A 75% Drop | Wondering Why SES AI Fell 81%? Here's What The Bears Saw | SES AI: 3 Key Takeaways for Long-Term Investors"
     },
     {
       "ticker": "GMRS",
@@ -323,7 +306,7 @@
       "insider_pct": 4.3,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading | Hesai Stock Jumps 20.1% in 1 Week: Can the Rally Continue Higher Now? | Is Hesai Stock Worth Buying as Growth Meets a Premium Valuation Now?"
+      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading | Hesai Stock Jumps 20.1% in 1 Week: Can the Rally Continue Higher Now? | Hesai's Q3 Revenue Climbs as New Robotics Spending Weighs on Profit"
     },
     {
       "ticker": "GLXY",
@@ -459,7 +442,7 @@
       "insider_pct": 29.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 9,
-      "recent_news": "“90% of Chip Materials Come From China,” per Dan Ives. How Much of That Does Micron’s $3 Billion Plan Cover? | Why USA Rare Earth Stock Surged 19.7% This Week | USA Rare Earth Rose 5% on Christmas Eve Despite a U.S.-China Truce Extension That Sank Rare-Earth Stocks Overnight"
+      "recent_news": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain | “90% of Chip Materials Come From China,” per Dan Ives. How Much of That Does Micron’s $3 Billion Plan Cover? | Why USA Rare Earth Stock Surged 19.7% This Week"
     },
     {
       "ticker": "OI",
