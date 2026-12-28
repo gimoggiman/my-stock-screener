@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-27T20:22:44.054103+00:00",
+  "last_updated_utc": "2026-12-28T00:36:12.892407+00:00",
   "tickers_scanned": 65,
   "results": [
     {
@@ -100,8 +100,8 @@
       "float_shares": 97439273,
       "cash_debt_ratio": 0.72,
       "insider_pct": 31.0,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Organigram Gets the Green Light to Buy Aurora Cannabis | Down 14.9% in 4 Weeks, Here's Why OrganiGram (OGI) Looks Ripe for a Turnaround | Organigram, Aurora Cannabis Secure Shareholder Approvals for Acquisition; January Closing Expected"
     },
     {
@@ -272,7 +272,7 @@
       "insider_pct": 6.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 4,
-      "recent_news": "“At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN? | Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft | Nvidia Will “Retain Ownership” of Chips Wherever There Are Questions. Bad News for IREN, Which Sells It GPU Time"
+      "recent_news": "Musk: Space Will Be “by Far the Cheapest Place to Put AI” Within 36 Months. That’s Bad News for CoreWeave | “At Least Four Neocloud Acquisitions” Are Coming in 2027, per SemiAnalysis. So Where Does That Leave Nebius and IREN? | Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft"
     },
     {
       "ticker": "IEP",
@@ -323,7 +323,7 @@
       "insider_pct": 4.3,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading | Is Hesai Stock Worth Buying as Growth Meets a Premium Valuation Now? | Hesai's Q3 Revenue Climbs as New Robotics Spending Weighs on Profit"
+      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading | Hesai Stock Jumps 20.1% in 1 Week: Can the Rally Continue Higher Now? | Is Hesai Stock Worth Buying as Growth Meets a Premium Valuation Now?"
     },
     {
       "ticker": "GLXY",
@@ -407,7 +407,7 @@
       "cash_debt_ratio": 0.0,
       "insider_pct": 5.4,
       "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 679,
+      "recent_dilution_filings_90d": 670,
       "recent_news": "Dave And Buster's Entertainment (PLAY) Stock Sees Fair Value Cut As Turnaround Questions Persist | Dave & Buster’s Rallies From Near Pandemic-Era Lows: Is a Short Squeeze Next? | Why Dave & Buster's Stock Trounced the Market Today"
     },
     {
@@ -510,7 +510,7 @@
       "insider_pct": 1.7,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 10,
-      "recent_news": "The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now | Should NuScale Investors Worry About a Reverse Split in 2027? | NuScale Just Gained 13% in a Week and Still Trades Below Its Cash. Take Profits, or Buy More?"
+      "recent_news": "Forget NuScale: BWX Technologies Is the Smarter Nuclear Stock to Buy for 2027 | The 1 Nuclear Energy Stock I'd Add to a Long-Term Portfolio Right Now | Should NuScale Investors Worry About a Reverse Split in 2027?"
     },
     {
       "ticker": "EROC",
