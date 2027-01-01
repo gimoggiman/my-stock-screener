@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-01T15:36:20.158865+00:00",
+  "last_updated_utc": "2027-01-01T21:58:35.996762+00:00",
   "tickers_scanned": 77,
   "results": [
     {
@@ -83,8 +83,8 @@
       "float_shares": null,
       "cash_debt_ratio": null,
       "insider_pct": null,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Google News | Navient LLC (JSM) Stock Price | Live Quotes &amp; Charts | NASDAQ - Timothy Sykes | Kongsberg misses order intake estimates, shares slip - Reuters"
     },
     {
@@ -423,8 +423,8 @@
       "float_shares": 131391551,
       "cash_debt_ratio": 2.86,
       "insider_pct": 9.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading | ATRenew: 3 Key Takeaways for Long-Term Investors | 3 Penny Stocks With Revenue Growth Up To 20%"
     },
     {
@@ -440,8 +440,8 @@
       "float_shares": 278408021,
       "cash_debt_ratio": 57.59,
       "insider_pct": 0.2,
-      "dilution_risk": "주의",
-      "recent_dilution_filings_90d": 1,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Musk Calls Cybercab “a Gamechanger.” Gary Marcus’s No Highways and 50 MPH Cap Say It’s Still Early | Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock | Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation"
     },
     {
@@ -457,8 +457,8 @@
       "float_shares": 224320323,
       "cash_debt_ratio": 6.64,
       "insider_pct": 8.9,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Butterfly Network (BFLY) Stock May Be 42% Below Fair Value On Cash Flow | Butterfly Network (BFLY) Ends 11.8% Lower Ahead of 2027 | What Makes Butterfly Network (BFLY) a Strong Bet?"
     },
     {
@@ -491,8 +491,8 @@
       "float_shares": 3743370,
       "cash_debt_ratio": 0.11,
       "insider_pct": 15.9,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 165,
       "recent_news": "Vivid Seats (SEAT) Stock Sees Fair Value Cut After Analyst Target Resets | Carlyle (CG) Stock Looks Expensive On Its 33% Slump | Vivid Seats (SEAT) Stock Sees Fair Value Cut As Analysts Weigh Recapitalization Risks"
     },
     {
@@ -542,8 +542,8 @@
       "float_shares": 210489888,
       "cash_debt_ratio": 3.73,
       "insider_pct": 26.0,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 6,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "Elon Musk’s Optimus has a customer problem Tesla can’t fix yet | Agility Robotics (AGLT) Loses Big Ahead of 2027. Here’s Why | Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today"
     },
     {
@@ -593,8 +593,8 @@
       "float_shares": 108784811,
       "cash_debt_ratio": 0.3,
       "insider_pct": 5.3,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 5,
       "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Softer in Wednesday Trading | Asian Equities Traded in the US as American Depositary Receipts Advance in Monday Trading | Asian Equities Traded in the US as American Depositary Receipts Rise in Friday Trading"
     },
     {
@@ -695,8 +695,8 @@
       "float_shares": 31504299,
       "cash_debt_ratio": null,
       "insider_pct": 1.7,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Sunshine Silver: Q3 Earnings Snapshot | Sunshine Silver Mining & Refining (SSMR) Expands Silver Valley Footprint, Is The Stock A Bargain? | Sunshine Silver increases Idaho holdings by 14,100 acres"
     },
     {
@@ -712,8 +712,8 @@
       "float_shares": null,
       "cash_debt_ratio": null,
       "insider_pct": null,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Google News | Live Oak prices 4M depositary shares of 8.75% Series B preferred stock - scanx.trade | Oak Point Wealth Management's iShares Core S&amp;P Total U.S. Stock Market ETF(ITOT) Holding History - GuruFocus"
     },
     {
@@ -729,8 +729,8 @@
       "float_shares": 1409594192,
       "cash_debt_ratio": 0.6,
       "insider_pct": 0.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Sibanye Stillwater Unit to Sell South African Gold Surface Assets to DRDGOLD | Sibanye Stillwater (SBSW) Stock Plunges in Thursday Rout | Newmont Sinks 6% as Gold Slides Below $3,800 on Fed’s Rate-Hike Signal"
     },
     {
