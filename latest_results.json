@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-02T09:55:52.695237+00:00",
+  "last_updated_utc": "2027-01-02T16:47:39.821432+00:00",
   "tickers_scanned": 77,
   "results": [
     {
@@ -49,8 +49,8 @@
       "float_shares": 164805523,
       "cash_debt_ratio": 0.15,
       "insider_pct": 5.9,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 8,
       "recent_news": "Huntsman (HUN) Stock Looks Fairly Valued As Cash Flow Recovers | Huntsman (HUN) Dropped, So What Is Behind The Latest Attention? | Huntsman: 3 Key Takeaways for Long-Term Investors"
     },
     {
@@ -100,8 +100,8 @@
       "float_shares": 113422017,
       "cash_debt_ratio": 0.06,
       "insider_pct": 0.4,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
       "recent_news": "Olin (OLN) Stock Could Be Trading At A Discount To Sales | Huntsman: 3 Key Takeaways for Long-Term Investors | Olin: 3 Key Takeaways for Long-Term Investors"
     },
     {
@@ -153,7 +153,7 @@
       "insider_pct": 10.6,
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
-      "recent_news": "Why JetBlue Stock Dived by Almost 14% Today | Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins | Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day"
+      "recent_news": "JetBlue (JBLU) Stock May Be Below Fair Value As Fuel Costs Rise | Why JetBlue Stock Dived by Almost 14% Today | Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins"
     },
     {
       "ticker": "AGMB",
@@ -304,34 +304,17 @@
       "float_shares": 130812070,
       "cash_debt_ratio": 0.21,
       "insider_pct": 63.1,
-      "dilution_risk": null,
-      "recent_dilution_filings_90d": null,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 103,
       "recent_news": "Here is Why Hedge Funds Are Piling On Twenty One Capital (XXI) | Strategy Sees BTC Yield Decline: Can It Reverse the Trend? | 3 Things to Know About Twenty One Capital's Q3"
     },
     {
-      "ticker": "DMRC",
-      "score": 48.9,
-      "last_close": 3.49,
-      "rel_volume": 1.46,
-      "price_change_pct": 7.06,
-      "gap_pct": 5.21,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null,
-      "market_cap": 96631752,
-      "float_shares": 21564568,
-      "cash_debt_ratio": 4.85,
-      "insider_pct": 29.5,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "Digimarc Q3: Gift Card Orders Grow as ARR Falls | Digimarc Corp (DMRC) (Q2 2026) Earnings Call Highlights: ARR Decline and Gift Card Momentum as ... | Digimarc Corp (DMRC) (Q3 2026) Earnings Call Highlights: Secure Gift Card Momentum Builds as ..."
-    },
-    {
       "ticker": "SLS",
-      "score": 47.2,
+      "score": 47.7,
       "last_close": 10.24,
       "rel_volume": 0.87,
       "price_change_pct": 7.45,
-      "gap_pct": 7.35,
+      "gap_pct": 7.61,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
       "market_cap": 2223394560,
@@ -368,7 +351,7 @@
       "gap_pct": 5.87,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 44617980,
+      "market_cap": 7436330,
       "float_shares": 116173050,
       "cash_debt_ratio": 0.12,
       "insider_pct": null,
@@ -445,6 +428,23 @@
       "recent_news": "Musk Calls Cybercab “a Gamechanger.” Gary Marcus’s No Highways and 50 MPH Cap Say It’s Still Early | Musk Tells Tesla Holders to “Believe the Exponential.” Its Robotaxi Revenue Has to Catch Up to the Stock | Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation"
     },
     {
+      "ticker": "SKIL",
+      "score": 42.7,
+      "last_close": 4.54,
+      "rel_volume": 0.23,
+      "price_change_pct": -19.07,
+      "gap_pct": -19.25,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 41680168,
+      "float_shares": 4624571,
+      "cash_debt_ratio": 0.13,
+      "insider_pct": 14.6,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 2,
+      "recent_news": "Here Is Why Bargain Hunters Would Love Fast-paced Mover Skillsoft (SKIL) | Skillsoft: 3 Key Takeaways for Long-Term Investors | Skillsoft Raises Fiscal 2027 Adjusted EBITDA Outlook on Cost Efficiencies, Oppenheimer Says"
+    },
+    {
       "ticker": "BFLY",
       "score": 41.7,
       "last_close": 5.11,
@@ -487,10 +487,10 @@
       "gap_pct": 24.65,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 20281502,
+      "market_cap": 20741574,
       "float_shares": 3743370,
       "cash_debt_ratio": 0.11,
-      "insider_pct": 15.9,
+      "insider_pct": 15.5,
       "dilution_risk": "높음",
       "recent_dilution_filings_90d": 165,
       "recent_news": "Vivid Seats (SEAT) Stock Sees Fair Value Cut After Analyst Target Resets | Carlyle (CG) Stock Looks Expensive On Its 33% Slump | Vivid Seats (SEAT) Stock Sees Fair Value Cut As Analysts Weigh Recapitalization Risks"
@@ -561,7 +561,7 @@
       "insider_pct": 11.5,
       "dilution_risk": null,
       "recent_dilution_filings_90d": null,
-      "recent_news": "Watch: U.S. Launches Operations Against Iran’s Islamic Revolutionary Guard Corps | Under Armour's Vote Costs Just 2.5% Despite Fairfax's 26% | Under Armour Is Cheap For A Reason, Fairfax Aside"
+      "recent_news": "Billionaire Prem Watsa Bought 7.6 Million Shares of a Beauty Stock While His Sportswear Investment Lost $128 Million in Value | Watch: U.S. Launches Operations Against Iran’s Islamic Revolutionary Guard Corps | Under Armour's Vote Costs Just 2.5% Despite Fairfax's 26%"
     },
     {
       "ticker": "PSLV",
@@ -615,21 +615,21 @@
       "recent_news": "Mizuho outlines its preferred oil and gas stocks for 2027 | Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls | Comstock Resources (CRK) Stock Gets Fair Value Trim As Analysts Cut Targets"
     },
     {
-      "ticker": "UAA",
-      "score": 33.1,
-      "last_close": 4.2,
-      "rel_volume": 0.68,
-      "price_change_pct": -5.41,
-      "gap_pct": -4.39,
+      "ticker": "LOT",
+      "score": 33.5,
+      "last_close": 0.228,
+      "rel_volume": 0.11,
+      "price_change_pct": 6.05,
+      "gap_pct": 7.12,
       "st_msg_count": null,
       "short_volume_ratio_pct": null,
-      "market_cap": 1804091136,
-      "float_shares": 281797138,
-      "cash_debt_ratio": 0.21,
-      "insider_pct": 10.6,
-      "dilution_risk": "낮음",
-      "recent_dilution_filings_90d": 0,
-      "recent_news": "Watch: U.S. Launches Operations Against Iran’s Islamic Revolutionary Guard Corps | Under Armour's Vote Costs Just 2.5% Despite Fairfax's 26% | Under Armour Is Cheap For A Reason, Fairfax Aside"
+      "market_cap": 147621184,
+      "float_shares": 8189677,
+      "cash_debt_ratio": 0.05,
+      "insider_pct": 87.1,
+      "dilution_risk": "높음",
+      "recent_dilution_filings_90d": 578,
+      "recent_news": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading | Asian Equities Traded in the US as American Depositary Receipts Edge Higher in Wednesday Trading | TomaGold Corporation (TSXV: LOT) Announces Private Placement to Fund Mineral Resource Estimate Update at Berrigan Mine Project"
     },
     {
       "ticker": "SNAP",
@@ -644,9 +644,26 @@
       "float_shares": 1153957572,
       "cash_debt_ratio": 0.67,
       "insider_pct": 21.8,
-      "dilution_risk": "높음",
-      "recent_dilution_filings_90d": 6,
+      "dilution_risk": null,
+      "recent_dilution_filings_90d": null,
       "recent_news": "What Bears Saw Before Snap Slid | Snap (SNAP) Stock Looks Reasonable After Its 86% Five Year Fall | How Investors Are Reacting To Snap (SNAP) Teen Safety Settlement"
+    },
+    {
+      "ticker": "UAA",
+      "score": 32.9,
+      "last_close": 4.2,
+      "rel_volume": 0.68,
+      "price_change_pct": -5.41,
+      "gap_pct": -4.28,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 1804091136,
+      "float_shares": 281797138,
+      "cash_debt_ratio": 0.21,
+      "insider_pct": 10.6,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Billionaire Prem Watsa Bought 7.6 Million Shares of a Beauty Stock While His Sportswear Investment Lost $128 Million in Value | Watch: U.S. Launches Operations Against Iran’s Islamic Revolutionary Guard Corps | Under Armour's Vote Costs Just 2.5% Despite Fairfax's 26%"
     },
     {
       "ticker": "KOS",
@@ -698,6 +715,23 @@
       "dilution_risk": "낮음",
       "recent_dilution_filings_90d": 0,
       "recent_news": "Sunshine Silver: Q3 Earnings Snapshot | Sunshine Silver Mining & Refining (SSMR) Expands Silver Valley Footprint, Is The Stock A Bargain? | Sunshine Silver increases Idaho holdings by 14,100 acres"
+    },
+    {
+      "ticker": "CNDT",
+      "score": 30.8,
+      "last_close": 0.825,
+      "rel_volume": 1.08,
+      "price_change_pct": -4.07,
+      "gap_pct": -2.92,
+      "st_msg_count": null,
+      "short_volume_ratio_pct": null,
+      "market_cap": 128499696,
+      "float_shares": 142176333,
+      "cash_debt_ratio": 0.28,
+      "insider_pct": 10.1,
+      "dilution_risk": "낮음",
+      "recent_dilution_filings_90d": 0,
+      "recent_news": "Conduent stock surges on $225M receivables facility deal | Zacks Industry Outlook Highlights Adecco, Barrett, Conduent and TriNet | 4 Outsourcing Stocks Worth Watching Despite Industry Setbacks"
     },
     {
       "ticker": "OAK-PB",
@@ -864,16 +898,6 @@
       "short_volume_ratio_pct": null
     },
     {
-      "ticker": "CAPR",
-      "score": 23.7,
-      "last_close": 1.5,
-      "rel_volume": 0.43,
-      "price_change_pct": -3.85,
-      "gap_pct": -3.53,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
       "ticker": "TROX",
       "score": 23.2,
       "last_close": 1.72,
@@ -900,16 +924,6 @@
       "rel_volume": 1.06,
       "price_change_pct": 1.79,
       "gap_pct": 1.43,
-      "st_msg_count": null,
-      "short_volume_ratio_pct": null
-    },
-    {
-      "ticker": "BMBL",
-      "score": 20.1,
-      "last_close": 6.02,
-      "rel_volume": 1.68,
-      "price_change_pct": 0.17,
-      "gap_pct": 0.0,
       "st_msg_count": null,
       "short_volume_ratio_pct": null
     },
